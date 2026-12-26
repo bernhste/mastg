@@ -25,13 +25,13 @@
         "type": "CFDictionaryRef",
         "name": "attributes",
         "value": {
+          "class": { "type": "NSString", "value": "genp" },
           "acct": { "type": "NSString", "value": "com.mastg.sectoken" },
-          "v_Data": { "type": "NSData", "value": "8767086b9f6f976g-a8df76" },
           "accc": {
             "type": "NSObject",
             "value": "<SecAccessControlRef: ak;od(cbio(pbioc()));odel(true);oe(true)>"
           },
-          "class": { "type": "NSString", "value": "genp" }
+          "v_Data": { "type": "NSData", "value": "8767086b9f6f976g-a8df76" }
         }
       }
     ],

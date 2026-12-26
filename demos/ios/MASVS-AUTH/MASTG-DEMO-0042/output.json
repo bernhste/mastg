@@ -2,6 +2,7 @@
   {
     "objcClass": "LAContext",
     "method": "evaluatePolicy:localizedReason:reply:",
+    "hashCode": "84d5ab1",
     "argsIn": [
       {
         "type": "LAPolicy",
@@ -13,11 +14,7 @@
         "name": "localizedReason",
         "value": "Authenticate to access your token"
       },
-      {
-        "type": "id",
-        "name": "reply",
-        "value": { "type": "NSBlock", "value": "NSBlock@11c60451" }
-      }
+      { "type": "id", "name": "reply", "value": { "type": "NSBlock", "value": "NSBlock@8f1b331" } }
     ]
   }
 ]

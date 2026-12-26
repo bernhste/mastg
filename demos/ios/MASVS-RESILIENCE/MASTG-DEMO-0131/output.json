@@ -13,7 +13,7 @@
     "returnValue": { "type": "int", "value": 0 },
     "stackTrace": {
       "nativeStackTrace": [
-        "VirtualDeviceDetector.currentMachineIdentifier() (MASTestApp.debug.dylib:0x1024e99b0)"
+        "VirtualDeviceDetector.currentMachineIdentifier() (MASTestApp.debug.dylib:0x104c059b0)"
       ]
     }
   },
@@ -31,17 +31,17 @@
     "returnValue": { "type": "int", "value": 0 },
     "stackTrace": {
       "nativeStackTrace": [
-        "closure #1 in VirtualDeviceDetector.currentMachineIdentifier() (MASTestApp.debug.dylib:0x1024eb470)"
+        "closure #1 in VirtualDeviceDetector.currentMachineIdentifier() (MASTestApp.debug.dylib:0x104c07470)"
       ]
     }
   },
   {
     "module": "Metal",
     "symbol": "MTLCreateSystemDefaultDevice",
-    "returnValue": { "type": "id", "value": "0x1039a5400" },
+    "returnValue": { "type": "id", "value": "0x1061b1400" },
     "stackTrace": {
       "nativeStackTrace": [
-        "VirtualDeviceDetector.metalIndicator() (MASTestApp.debug.dylib:0x1024e9dc8)"
+        "VirtualDeviceDetector.metalIndicator() (MASTestApp.debug.dylib:0x104c05dc8)"
       ]
     }
   },
@@ -56,7 +56,7 @@
     },
     "stackTrace": {
       "nativeStackTrace": [
-        "closure #1 in VirtualDeviceDetector.corelliumDaemonExists() (MASTestApp.debug.dylib:0x1024ebb70)"
+        "closure #1 in VirtualDeviceDetector.corelliumDaemonExists() (MASTestApp.debug.dylib:0x104c07b70)"
       ]
     }
   }

@@ -2,36 +2,40 @@
   {
     "objcClass": "WKWebpagePreferences",
     "method": "setAllowsContentJavaScript:",
+    "hashCode": "3cc4801",
     "argsIn": [{ "type": "BOOL", "value": true }]
   },
   {
     "objcClass": "WKPreferences",
     "method": "_setAllowFileAccessFromFileURLs:",
+    "hashCode": "a34db81",
     "argsIn": [{ "type": "BOOL", "value": true }]
   },
   {
     "objcClass": "WKWebViewConfiguration",
     "method": "_setAllowUniversalAccessFromFileURLs:",
+    "hashCode": "a5c9b81",
     "argsIn": [{ "type": "BOOL", "value": false }]
   },
   {
     "objcClass": "WKWebView",
     "method": "loadFileURL:allowingReadAccessToURL:",
+    "hashCode": "3ce0001",
     "argsIn": [
       {
         "type": "NSURL *",
         "name": "URL",
-        "value": "file:///Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/B23C4EDD-CFAE-41B4-80D8-922065833F8E/Library/Caches/demoRoot/app/index.html"
+        "value": "file:///Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/C7633261-FCFA-4D03-8E55-6BE796B23C99/Library/Caches/demoRoot/app/index.html"
       },
       {
         "type": "NSURL *",
         "name": "readAccessURL",
-        "value": "file:///Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/B23C4EDD-CFAE-41B4-80D8-922065833F8E/Library/Caches/demoRoot/"
+        "value": "file:///Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/C7633261-FCFA-4D03-8E55-6BE796B23C99/Library/Caches/demoRoot/"
       }
     ],
     "returnValue": {
       "type": "id",
-      "value": { "type": "WKNavigation", "value": "WKNavigation@623fc01" }
+      "value": { "type": "WKNavigation", "value": "WKNavigation@3e47c01" }
     }
   }
 ]

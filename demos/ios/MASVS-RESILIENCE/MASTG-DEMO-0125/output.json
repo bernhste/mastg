@@ -28,8 +28,8 @@
     "module": "libsystem_trace.dylib",
     "symbol": "_os_log_impl",
     "argsIn": [
-      { "type": "void *", "name": "dso", "value": "0x102420000" },
-      { "type": "void *", "name": "log", "value": "0x103a3e940" },
+      { "type": "void *", "name": "dso", "value": "0x1025e4000" },
+      { "type": "void *", "name": "log", "value": "0x10983db40" },
       { "type": "uint8_t", "name": "type", "value": 2 },
       {
         "type": "const char *",
@@ -42,8 +42,8 @@
     "module": "libsystem_trace.dylib",
     "symbol": "_os_log_impl",
     "argsIn": [
-      { "type": "void *", "name": "dso", "value": "0x102420000" },
-      { "type": "void *", "name": "log", "value": "0x103a3e940" },
+      { "type": "void *", "name": "dso", "value": "0x1025e4000" },
+      { "type": "void *", "name": "log", "value": "0x10983db40" },
       { "type": "uint8_t", "name": "type", "value": 2 },
       {
         "type": "const char *",

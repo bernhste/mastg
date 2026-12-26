@@ -2,6 +2,7 @@
   {
     "objcClass": "NSNotificationCenter",
     "method": "postNotificationName:object:userInfo:",
+    "hashCode": "3852961",
     "argsIn": [
       { "type": "NSString *", "name": "name", "value": "UITextFieldTextDidEndEditingNotification" },
       {
@@ -27,6 +28,7 @@
   {
     "objcClass": "NSNotificationCenter",
     "method": "postNotificationName:object:userInfo:",
+    "hashCode": "3852961",
     "argsIn": [
       { "type": "NSString *", "name": "name", "value": "UITextFieldTextDidEndEditingNotification" },
       {
@@ -52,6 +54,7 @@
   {
     "objcClass": "NSNotificationCenter",
     "method": "postNotificationName:object:userInfo:",
+    "hashCode": "3852961",
     "argsIn": [
       { "type": "NSString *", "name": "name", "value": "UITextFieldTextDidEndEditingNotification" },
       {
@@ -77,13 +80,14 @@
   {
     "objcClass": "NSNotificationCenter",
     "method": "postNotificationName:object:userInfo:",
+    "hashCode": "3852961",
     "argsIn": [
       { "type": "NSString *", "name": "name", "value": "UITextFieldTextDidEndEditingNotification" },
       {
         "type": "id",
         "name": "control",
         "value": {
-          "type": "SwiftUI.UIKitTextField",
+          "type": "UITextField",
           "value": {
             "text": "5678",
             "placeholder": "OTP 2",

@@ -2,6 +2,7 @@
   {
     "objcClass": "LAContext",
     "method": "canEvaluatePolicy:error:",
+    "hashCode": "9c9f021",
     "argsIn": [
       { "type": "LAPolicy", "name": "policy", "value": "LAPolicyDeviceOwnerAuthentication" }
     ],

@@ -1,24 +1,24 @@
 [
   {
-    "id": "501c9267-4a46-4b1d-9aba-893cba84ca86",
-    "timestamp": "2026-12-25T17:21:33.767Z",
+    "id": "3397f8f1-b583-4e0e-b7d4-8515789850f5",
+    "timestamp": "2026-12-26T16:29:13.189Z",
     "type": "session-start",
-    "frooky": "0.13.0b3",
+    "frooky": "0.13.0b8",
     "frida": { "host": "17.32.3", "device": "17.32.3", "agent": "17.32.3" },
     "runtime": "qjs",
     "device": { "name": "Local System", "platform": "iOS", "arch": "arm64" },
     "target": {
       "identifier": "org.owasp.mastestapp.MASTestApp-iOS",
       "name": "MASTestApp",
-      "pid": 42019,
+      "pid": 5436,
       "spawned": false,
       "version": "1.0",
       "build": "1"
     }
   },
   {
-    "id": "80c16b33-feeb-45f2-b6d6-1207e5c6e16f",
-    "timestamp": "2026-12-25T17:21:33.768Z",
+    "id": "00fb4eaf-379e-4510-ad03-27d0ea59b339",
+    "timestamp": "2026-12-26T16:29:13.190Z",
     "type": "hook-file",
     "state": "loaded",
     "hookFile": "MASTG-DEMO-0127",
@@ -31,8 +31,8 @@
     }
   },
   {
-    "id": "84fd4911-3e16-431d-b793-36e84ed47f0e",
-    "timestamp": "2026-12-25T17:21:33.900Z",
+    "id": "150366e4-11c2-4df1-9fa8-4a5f13e544c9",
+    "timestamp": "2026-12-26T16:29:13.552Z",
     "type": "hook",
     "state": "hooked",
     "hookFile": "MASTG-DEMO-0127",
@@ -42,8 +42,8 @@
     "methodType": "class"
   },
   {
-    "id": "84fd4911-3e16-431d-b793-36e84ed47f10",
-    "timestamp": "2026-12-25T17:21:33.901Z",
+    "id": "150366e4-11c2-4df1-9fa8-4a5f13e544cb",
+    "timestamp": "2026-12-26T16:29:13.554Z",
     "type": "hook",
     "state": "hooked",
     "hookFile": "MASTG-DEMO-0127",
@@ -53,8 +53,8 @@
     "methodType": "instance"
   },
   {
-    "id": "84fd4911-3e16-431d-b793-36e84ed47f12",
-    "timestamp": "2026-12-25T17:21:33.901Z",
+    "id": "150366e4-11c2-4df1-9fa8-4a5f13e544cd",
+    "timestamp": "2026-12-26T16:29:13.555Z",
     "type": "hook",
     "state": "hooked",
     "hookFile": "MASTG-DEMO-0127",
@@ -64,8 +64,8 @@
     "methodType": "instance"
   },
   {
-    "id": "84fd4911-3e16-431d-b793-36e84ed47f14",
-    "timestamp": "2026-12-25T17:21:33.902Z",
+    "id": "150366e4-11c2-4df1-9fa8-4a5f13e544cf",
+    "timestamp": "2026-12-26T16:29:13.561Z",
     "type": "hook",
     "state": "hooked",
     "hookFile": "MASTG-DEMO-0127",
@@ -75,8 +75,8 @@
     "methodType": "instance"
   },
   {
-    "id": "84fd4911-3e16-431d-b793-36e84ed47f16",
-    "timestamp": "2026-12-25T17:21:33.902Z",
+    "id": "150366e4-11c2-4df1-9fa8-4a5f13e544d1",
+    "timestamp": "2026-12-26T16:29:13.563Z",
     "type": "hook",
     "state": "hooked",
     "hookFile": "MASTG-DEMO-0127",
@@ -86,8 +86,8 @@
     "methodType": "instance"
   },
   {
-    "id": "84fd4911-3e16-431d-b793-36e84ed47f18",
-    "timestamp": "2026-12-25T17:21:33.902Z",
+    "id": "150366e4-11c2-4df1-9fa8-4a5f13e544d3",
+    "timestamp": "2026-12-26T16:29:13.564Z",
     "type": "hook",
     "state": "hooked",
     "hookFile": "MASTG-DEMO-0127",
@@ -97,8 +97,8 @@
     "methodType": "instance"
   },
   {
-    "id": "84fd4911-3e16-431d-b793-36e84ed47f1a",
-    "timestamp": "2026-12-25T17:21:33.903Z",
+    "id": "150366e4-11c2-4df1-9fa8-4a5f13e544d5",
+    "timestamp": "2026-12-26T16:29:13.565Z",
     "type": "hook",
     "state": "hooked",
     "hookFile": "MASTG-DEMO-0127",
@@ -108,11 +108,11 @@
     "methodType": "instance"
   },
   {
-    "id": "c309dfcc-98d7-4038-948e-b12dcda1c97b",
-    "timestamp": "2026-12-25T17:21:42.398Z",
+    "id": "8dc9e9ed-9abf-4b30-b488-3380195edd77",
+    "timestamp": "2026-12-26T16:29:23.029Z",
     "type": "session-end",
     "reason": "user-interrupt",
-    "duration": 8.776,
+    "duration": 9.978,
     "hooks": [
       {
         "hookFile": "MASTG-DEMO-0127",

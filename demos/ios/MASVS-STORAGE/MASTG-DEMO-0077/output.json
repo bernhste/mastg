@@ -2,6 +2,7 @@
   {
     "objcClass": "NSNotificationCenter",
     "method": "postNotificationName:object:userInfo:",
+    "hashCode": "51daec1",
     "argsIn": [
       { "type": "NSString *", "name": "name", "value": "UITextFieldTextDidEndEditingNotification" },
       {
@@ -29,6 +30,7 @@
   {
     "objcClass": "NSNotificationCenter",
     "method": "postNotificationName:object:userInfo:",
+    "hashCode": "51daec1",
     "argsIn": [
       { "type": "NSString *", "name": "name", "value": "UITextFieldTextDidEndEditingNotification" },
       {
@@ -56,6 +58,7 @@
   {
     "objcClass": "NSNotificationCenter",
     "method": "postNotificationName:object:userInfo:",
+    "hashCode": "51daec1",
     "argsIn": [
       { "type": "NSString *", "name": "name", "value": "UITextFieldTextDidEndEditingNotification" },
       {

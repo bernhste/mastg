@@ -6,7 +6,7 @@
       {
         "type": "const char *",
         "name": "path",
-        "value": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/A99F9AB0-52C1-4696-88DC-051124834CFA/Documents/secret.json"
+        "value": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/0A103398-2B24-4718-8E9B-1FC3123C520C/Documents/secret.json"
       },
       { "type": "int", "name": "flags", "value": ["O_WRONLY", "O_CREAT", "O_TRUNC"] }
     ],
@@ -14,7 +14,7 @@
       "type": "int",
       "value": {
         "fd": 4,
-        "path": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/A99F9AB0-52C1-4696-88DC-051124834CFA/Documents/secret.json"
+        "path": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/0A103398-2B24-4718-8E9B-1FC3123C520C/Documents/secret.json"
       }
     }
   },
@@ -25,7 +25,7 @@
       {
         "type": "const char *",
         "name": "path",
-        "value": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/A99F9AB0-52C1-4696-88DC-051124834CFA/Library/secret.json"
+        "value": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/0A103398-2B24-4718-8E9B-1FC3123C520C/Library/secret.json"
       },
       { "type": "int", "name": "flags", "value": ["O_WRONLY", "O_CREAT", "O_TRUNC"] }
     ],
@@ -33,7 +33,7 @@
       "type": "int",
       "value": {
         "fd": 4,
-        "path": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/A99F9AB0-52C1-4696-88DC-051124834CFA/Library/secret.json"
+        "path": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/0A103398-2B24-4718-8E9B-1FC3123C520C/Library/secret.json"
       }
     }
   },
@@ -44,7 +44,7 @@
       {
         "type": "const char *",
         "name": "path",
-        "value": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/A99F9AB0-52C1-4696-88DC-051124834CFA/Library/Application Support/secret.json"
+        "value": "/Users/stefan/Library/Developer/CoreSimulator/Devices/8A5EFD4F-D777-4DB4-8F28-C105B60D2C1A/data/Containers/Data/Application/0A103398-2B24-4718-8E9B-1FC3123C520C/Library/Application Support/secret.json"
       },
       { "type": "int", "name": "flags", "value": ["O_WRONLY", "O_CREAT", "O_TRUNC"] }
     ],

@@ -37,7 +37,7 @@ The test case fails because the output shows the password field with `isSecureTe
 - The password input (`password_field`) has `isSecureTextEntry` set to `false` and contains sensitive data.
 - The username input (`username_field`) has `isSecureTextEntry` set to `false` but is not considered sensitive.
 - The OTP 1 input (`otp_1_field`) has `isSecureTextEntry` set to `true`, masking the sensitive data.
-- The OTP 2 input (`otp_2_field`) is a SwiftUI `SecureField` (`SwiftUI.UIKitTextField`) which always masks input, with `placeholder` set to `OTP 2` and `isSecureTextEntry` set to `true` confirming masking of the data.
+- The OTP 2 input (`otp_2_field`) is a SwiftUI `SecureField` which always masks input, with `placeholder` set to `OTP 2` and `isSecureTextEntry` set to `true` confirming masking of the data.
 
 !!! note
     Exposed fields display typed characters in plain text, while masked fields show bullet characters, so the test can also be verified visually by observing the on-screen behavior.
