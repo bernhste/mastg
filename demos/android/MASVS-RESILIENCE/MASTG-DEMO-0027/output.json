@@ -2,6 +2,7 @@
   {
     "javaClass": "android.app.KeyguardManager",
     "method": "isDeviceSecure",
+    "hashCode": "f46223a",
     "returnValue": { "type": "boolean", "value": false },
     "stackTrace": {
       "javaStackTrace": ["org.owasp.mastestapp.MastgTest.isDeviceSecure (MastgTest.kt:24)"]
@@ -10,6 +11,7 @@
   {
     "javaClass": "android.hardware.biometrics.BiometricManager",
     "method": "canAuthenticate",
+    "hashCode": "4eb0448",
     "argsIn": [{ "type": "int", "name": "authenticators", "value": ["BIOMETRIC_STRONG"] }],
     "returnValue": { "type": "int", "value": "BIOMETRIC_ERROR_NONE_ENROLLED" },
     "stackTrace": {

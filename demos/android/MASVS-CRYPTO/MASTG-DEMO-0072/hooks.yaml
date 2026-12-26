@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0072
-  name: Runtime Use of Asymmetric Key Pairs Used For Multiple Purposes
+  name: Runtime Use of Asymmetric Key Pairs Used For Multiple Purposes with frooky
   platform: Android
 
 settings:
@@ -20,7 +20,7 @@ hookCollections:
       - method: $init
         params:
           - [java.lang.String, keystoreAlias]
-          - [int, purposes, { decoder: { bitmask: { class: android.security.keystore.KeyProperties, fields: "PURPOSE_*" } } }]
+          - [int, purposes, { decoder: { bitmask: { class: android.security.keystore.KeyProperties, names: "PURPOSE_*" } } }]
 
   # Docs: https://developer.android.com/reference/javax/crypto/Cipher
   - javaClass: javax.crypto.Cipher
@@ -30,11 +30,11 @@ hookCollections:
           - [java.lang.String, transformation]
       - method: init
         params:
-          - [int, opmode, { decoder: { constant: { fields: "*_MODE" } } }]
+          - [int, opmode, { decoder: { constant: { names: "*_MODE" } } }]
           - [java.security.Key, key]
       - method: init
         params:
-          - [int, opmode, { decoder: { constant: { fields: "*_MODE" } } }]
+          - [int, opmode, { decoder: { constant: { names: "*_MODE" } } }]
           - [java.security.cert.Certificate, certificate]
 
   # Docs: https://developer.android.com/reference/java/security/Signature

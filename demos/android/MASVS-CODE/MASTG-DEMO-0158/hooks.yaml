@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0158
-  name: Runtime Use of WebViewClient URL Loading Handlers
+  name: Runtime Use of WebViewClient URL Loading Handlers with frooky
   platform: Android
 
 types:
@@ -38,6 +38,7 @@ hookCollections:
   # Record URL component reads only when called from a WebViewClient URL handler
   # Docs: https://developer.android.com/reference/android/net/Uri
   - javaClass: android.net.Uri
+    includeSubclasses: true
     settings:
       callerFilter: { matches: "\\.(shouldOverrideUrlLoading|shouldInterceptRequest)$" }
     hooks:

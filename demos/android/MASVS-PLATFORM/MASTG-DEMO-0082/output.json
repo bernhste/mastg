@@ -2,10 +2,12 @@
   {
     "javaClass": "com.android.webview.chromium.ContentSettingsAdapter",
     "method": "setDomStorageEnabled",
+    "hashCode": "dde88f",
     "argsIn": [{ "type": "boolean", "value": true }]
   },
   {
     "javaClass": "com.android.webview.chromium.g",
-    "method": "deleteAllData"
+    "method": "deleteAllData",
+    "hashCode": "fa80e2f"
   }
 ]

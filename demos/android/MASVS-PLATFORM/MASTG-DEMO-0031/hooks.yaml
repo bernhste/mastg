@@ -1,11 +1,12 @@
 metadata:
   id: MASTG-DEMO-0031
-  name: Uses of WebViews Allowing Local File Access
+  name: Uses of WebViews Allowing Local File Access with frooky
   platform: Android
 
 types:
   # Show the effective settings of the WebView instead of only its class
-  android.webkit.WebView: { decoder: { call: [getSettings] } }
+  android.webkit.WebView:
+    decoder: { call: [getSettings] }
 
 hookCollections:
   # Record explicit WebSettings setter calls

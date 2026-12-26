@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0038
-  name: Detecting StrictMode Uses
+  name: Detecting StrictMode Uses with frooky
   platform: Android
 
 settings:
@@ -14,6 +14,8 @@ hookCollections:
       - setThreadPolicy
 
   # Matches StrictMode.VmPolicy.Builder and StrictMode.ThreadPolicy.Builder
+  # Docs: https://developer.android.com/reference/android/os/StrictMode.VmPolicy.Builder
+  # Docs: https://developer.android.com/reference/android/os/StrictMode.ThreadPolicy.Builder
   - javaClass: android.os.StrictMode.*Policy.Builder
     hooks:
       - "detect*"

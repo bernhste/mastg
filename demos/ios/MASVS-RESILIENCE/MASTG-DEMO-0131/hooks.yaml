@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0131
-  name: Detecting Virtual Device Detection Checks
+  name: Detecting Virtual Device Detection Checks with frooky
   platform: iOS
 
 settings:
@@ -15,6 +15,7 @@ hookCollections:
       - symbol: MTLCreateSystemDefaultDevice
         returns: id
 
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/sysctlbyname.3.html
   - module: libsystem_c.dylib
     hooks:
       - symbol: sysctlbyname
@@ -24,6 +25,7 @@ hookCollections:
           - [size_t *, oldlenp, { direction: inout }]
         returns: [int, { errno: true }]
 
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/stat.2.html
   - module: libsystem_kernel.dylib
     hooks:
       - symbol: stat

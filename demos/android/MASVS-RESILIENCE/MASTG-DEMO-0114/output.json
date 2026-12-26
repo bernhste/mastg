@@ -4,8 +4,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.BOARD" },
-      { "type": "java.lang.String", "value": "goldfish_x86_64" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.BOARD" },
+      { "type": "java.lang.String", "name": "value", "value": "goldfish_x86_64" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -17,8 +17,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.BRAND" },
-      { "type": "java.lang.String", "value": "google" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.BRAND" },
+      { "type": "java.lang.String", "name": "value", "value": "google" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -30,8 +30,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.DEVICE" },
-      { "type": "java.lang.String", "value": "emu64xa" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.DEVICE" },
+      { "type": "java.lang.String", "name": "value", "value": "emu64xa" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -43,9 +43,10 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.FINGERPRINT" },
+      { "type": "java.lang.String", "name": "name", "value": "Build.FINGERPRINT" },
       {
         "type": "java.lang.String",
+        "name": "value",
         "value": "google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys"
       }
     ],
@@ -59,8 +60,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.MODEL" },
-      { "type": "java.lang.String", "value": "sdk_gphone64_x86_64" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.MODEL" },
+      { "type": "java.lang.String", "name": "value", "value": "sdk_gphone64_x86_64" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -72,8 +73,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.MANUFACTURER" },
-      { "type": "java.lang.String", "value": "Google" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.MANUFACTURER" },
+      { "type": "java.lang.String", "name": "value", "value": "Google" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -85,8 +86,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.PRODUCT" },
-      { "type": "java.lang.String", "value": "sdk_gphone64_x86_64" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.PRODUCT" },
+      { "type": "java.lang.String", "name": "value", "value": "sdk_gphone64_x86_64" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -98,8 +99,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.HARDWARE" },
-      { "type": "java.lang.String", "value": "ranchu" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.HARDWARE" },
+      { "type": "java.lang.String", "name": "value", "value": "ranchu" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -111,8 +112,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.ID" },
-      { "type": "java.lang.String", "value": "BE2A.250530.026.F3" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.ID" },
+      { "type": "java.lang.String", "name": "value", "value": "BE2A.250530.026.F3" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -129,8 +130,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.RADIO" },
-      { "type": "java.lang.String", "value": "1.0.0.0" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.RADIO" },
+      { "type": "java.lang.String", "name": "value", "value": "1.0.0.0" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -140,15 +141,15 @@
   {
     "javaClass": "android.os.Build",
     "method": "getSerial",
-    "exception": "java.lang.SecurityException: getSerial: The uid 10419 does not meet the requirements to access device identifiers."
+    "exception": "java.lang.SecurityException: getSerial: The uid 10447 does not meet the requirements to access device identifiers."
   },
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.SERIAL" },
-      { "type": "java.lang.String", "value": "unknown" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.SERIAL" },
+      { "type": "java.lang.String", "name": "value", "value": "unknown" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -160,8 +161,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.TAGS" },
-      { "type": "java.lang.String", "value": "dev-keys" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.TAGS" },
+      { "type": "java.lang.String", "name": "value", "value": "dev-keys" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -173,8 +174,8 @@
     "method": "queryBuildValue",
     "hashCode": "ca4e8db",
     "argsIn": [
-      { "type": "java.lang.String", "value": "Build.USER" },
-      { "type": "java.lang.String", "value": "android-build" }
+      { "type": "java.lang.String", "name": "name", "value": "Build.USER" },
+      { "type": "java.lang.String", "name": "value", "value": "android-build" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
@@ -186,7 +187,7 @@
     "method": "hasSystemFeature",
     "hashCode": "58c9eb6",
     "argsIn": [
-      { "type": "java.lang.String", "name": "name", "value": "android.hardware.telephony" }
+      { "type": "java.lang.String", "name": "featureName", "value": "android.hardware.telephony" }
     ],
     "returnValue": { "type": "boolean", "value": true }
   },
@@ -225,7 +226,11 @@
     "method": "hasSystemFeature",
     "hashCode": "14a3abc",
     "argsIn": [
-      { "type": "java.lang.String", "name": "name", "value": "android.hardware.telephony.calling" }
+      {
+        "type": "java.lang.String",
+        "name": "featureName",
+        "value": "android.hardware.telephony.calling"
+      }
     ],
     "returnValue": { "type": "boolean", "value": true }
   },
@@ -254,6 +259,7 @@
     "argsIn": [
       {
         "type": "android.content.Intent",
+        "name": "intent",
         "value": {
           "action": "android.intent.action.MAIN",
           "flags": [],
@@ -262,17 +268,32 @@
           ]
         }
       },
-      { "type": "android.content.pm.PackageManager.ResolveInfoFlags", "value": { "mValue": 0 } }
+      {
+        "type": "android.content.pm.PackageManager.ResolveInfoFlags",
+        "name": "flags",
+        "value": { "mValue": 0 }
+      }
     ],
-    "returnValue": { "type": "java.util.List", "value": { "size": 24 } }
+    "returnValue": {
+      "type": "java.util.List",
+      "value": { "type": "java.util.ArrayList", "value": { "size": 24 } }
+    }
   },
   {
     "javaClass": "android.app.ApplicationPackageManager",
     "method": "getPackageInfo",
     "hashCode": "58c9eb6",
     "argsIn": [
-      { "type": "java.lang.String", "value": "com.google.android.launcher.layouts.genymotion" },
-      { "type": "android.content.pm.PackageManager.PackageInfoFlags", "value": { "mValue": 0 } }
+      {
+        "type": "java.lang.String",
+        "name": "packageName",
+        "value": "com.google.android.launcher.layouts.genymotion"
+      },
+      {
+        "type": "android.content.pm.PackageManager.PackageInfoFlags",
+        "name": "flags",
+        "value": { "mValue": 0 }
+      }
     ],
     "exception": "android.content.pm.PackageManager$NameNotFoundException: com.google.android.launcher.layouts.genymotion"
   },
@@ -281,8 +302,12 @@
     "method": "getPackageInfo",
     "hashCode": "58c9eb6",
     "argsIn": [
-      { "type": "java.lang.String", "value": "com.bignox.app" },
-      { "type": "android.content.pm.PackageManager.PackageInfoFlags", "value": { "mValue": 0 } }
+      { "type": "java.lang.String", "name": "packageName", "value": "com.bignox.app" },
+      {
+        "type": "android.content.pm.PackageManager.PackageInfoFlags",
+        "name": "flags",
+        "value": { "mValue": 0 }
+      }
     ],
     "exception": "android.content.pm.PackageManager$NameNotFoundException: com.bignox.app"
   },
@@ -290,8 +315,11 @@
     "javaClass": "android.app.ActivityManager",
     "method": "getRunningServices",
     "hashCode": "ad82166",
-    "argsIn": [{ "type": "int", "value": 20 }],
-    "returnValue": { "type": "java.util.List", "value": { "size": 0 } }
+    "argsIn": [{ "type": "int", "name": "maxNum", "value": 20 }],
+    "returnValue": {
+      "type": "java.util.List",
+      "value": { "type": "java.util.ArrayList", "value": { "size": 0 } }
+    }
   },
   {
     "javaClass": "android.opengl.GLES20",

@@ -2,7 +2,14 @@
   {
     "javaClass": "android.view.View",
     "method": "setAccessibilityDataSensitive",
-    "argsIn": [{ "type": "int", "name": "mode", "value": "ACCESSIBILITY_DATA_SENSITIVE_YES" }],
+    "hashCode": "75942c0",
+    "argsIn": [
+      {
+        "type": "int",
+        "name": "accessibilityDataSensitive",
+        "value": "ACCESSIBILITY_DATA_SENSITIVE_YES"
+      }
+    ],
     "stackTrace": {
       "javaStackTrace": ["org.owasp.mastestapp.MastgTest.mastgTest (MastgTest.kt:53)"]
     }
@@ -10,7 +17,8 @@
   {
     "javaClass": "android.view.View",
     "method": "setFilterTouchesWhenObscured",
-    "argsIn": [{ "type": "boolean", "name": "filter", "value": true }],
+    "hashCode": "aa0494a",
+    "argsIn": [{ "type": "boolean", "name": "enabled", "value": true }],
     "stackTrace": {
       "javaStackTrace": ["org.owasp.mastestapp.MastgTest.mastgTest (MastgTest.kt:58)"]
     }
@@ -18,7 +26,14 @@
   {
     "javaClass": "android.view.View",
     "method": "setAccessibilityDataSensitive",
-    "argsIn": [{ "type": "int", "name": "mode", "value": "ACCESSIBILITY_DATA_SENSITIVE_YES" }],
+    "hashCode": "5cff0bb",
+    "argsIn": [
+      {
+        "type": "int",
+        "name": "accessibilityDataSensitive",
+        "value": "ACCESSIBILITY_DATA_SENSITIVE_YES"
+      }
+    ],
     "stackTrace": {
       "javaStackTrace": ["org.owasp.mastestapp.MastgTest.mastgTest (MastgTest.kt:65)"]
     }
@@ -26,7 +41,14 @@
   {
     "javaClass": "android.view.View",
     "method": "setAccessibilityDataSensitive",
-    "argsIn": [{ "type": "int", "name": "mode", "value": "ACCESSIBILITY_DATA_SENSITIVE_NO" }],
+    "hashCode": "df634aa",
+    "argsIn": [
+      {
+        "type": "int",
+        "name": "accessibilityDataSensitive",
+        "value": "ACCESSIBILITY_DATA_SENSITIVE_NO"
+      }
+    ],
     "stackTrace": {
       "javaStackTrace": ["org.owasp.mastestapp.MastgTest.mastgTest (MastgTest.kt:75)"]
     }

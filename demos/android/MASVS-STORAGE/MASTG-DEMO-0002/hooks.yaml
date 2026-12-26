@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0002
-  name: External Storage APIs Tracing
+  name: External Storage APIs Tracing with frooky
   platform: Android
 
 hookCollections:

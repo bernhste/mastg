@@ -18,7 +18,7 @@ This demo uses the same sample as @MASTG-DEMO-0112.
 1. Make sure @MASTG-TOOL-0145 is installed on your machine and the frida-server running on the device.
 2. Run `run.sh` to spawn the app with @MASTG-TOOL-0145.
 3. Fill in the login form: enter text in all fields, tap **Next**, enter a value in the OTP 2 field, and tap **Submit**.
-4. Stop the script by pressing `Ctrl+C`.
+4. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ hooks.yaml # run.sh }}
 

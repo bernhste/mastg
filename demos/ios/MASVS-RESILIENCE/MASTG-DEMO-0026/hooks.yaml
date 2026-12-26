@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0026
-  name: Runtime Use of LAContext.canEvaluatePolicy
+  name: Runtime Use of LAContext.canEvaluatePolicy with frooky
   platform: iOS
 
 hookCollections:

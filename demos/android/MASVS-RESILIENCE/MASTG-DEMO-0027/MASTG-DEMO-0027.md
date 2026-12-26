@@ -1,6 +1,6 @@
 ---
 platform: android
-title: Runtime Use of KeyguardManager.isDeviceSecure and BiometricManager.canAuthenticate APIs with Frida
+title: Runtime Use of KeyguardManager.isDeviceSecure and BiometricManager.canAuthenticate APIs with frooky
 id: MASTG-DEMO-0027
 code: [kotlin]
 test: MASTG-TEST-0249
@@ -18,7 +18,7 @@ This sample checks if the device has a secure lock screen via `KeyguardManager.i
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145
 4. Click the **Start** button
-5. Stop the script by pressing `Ctrl+C`
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
 {{ hooks.yaml # run.sh }}
 

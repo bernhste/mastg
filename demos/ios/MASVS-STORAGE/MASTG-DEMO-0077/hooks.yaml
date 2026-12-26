@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0077
-  name: Runtime Monitoring of Text Fields Eligible for Keyboard Caching
+  name: Runtime Monitoring of Text Fields Eligible for Keyboard Caching with frooky
   platform: iOS
 
 types:

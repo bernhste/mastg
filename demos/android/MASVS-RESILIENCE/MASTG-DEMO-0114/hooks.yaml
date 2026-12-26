@@ -1,15 +1,23 @@
 metadata:
   id: MASTG-DEMO-0114
-  name: Detecting Emulator Detection Checks
+  name: Detecting Emulator Detection Checks with frooky
   platform: Android
 
 settings:
-  callerFilter: { startsWith: org.owasp.mastestapp.MastgTest }
+  callerFilter: { startsWith: org.owasp.mastestapp.MastgTest. }
+
+types:
+  # Show the size of returned lists instead of the unrelated apps and services on the device
+  java.util.List:
+    decoder: { call: [size] }
 
 hookCollections:
   - javaClass: org.owasp.mastestapp.MastgTest
     hooks:
-      - queryBuildValue
+      - method: queryBuildValue
+        params:
+          - [java.lang.String, name]
+          - [java.lang.String, value]
 
   # Docs: https://developer.android.com/reference/android/os/Build
   - javaClass: android.os.Build
@@ -23,35 +31,51 @@ hookCollections:
       - getLine1Number
       - getNetworkCountryIso
       - method: getNetworkType
-        returns: { decoder: { constant: { fields: "NETWORK_TYPE_*" } } }
+        returns:
+          decoder: { constant: { names: "NETWORK_TYPE_*" } }
       - getNetworkOperator
       - getNetworkOperatorName
       - method: getPhoneType
-        returns: { decoder: { constant: { fields: "PHONE_TYPE_*" } } }
+        returns:
+          decoder: { constant: { names: "PHONE_TYPE_*" } }
       - getSimCountryIso
       - getVoiceMailNumber
 
-  # Decode returned lists by their size to avoid dumping unrelated preinstalled packages on the device
   # Docs: https://developer.android.com/reference/android/content/pm/PackageManager
   - javaClass: android.content.pm.PackageManager
     includeSubclasses: true
     hooks:
       - method: hasSystemFeature
         params:
-          - [java.lang.String, name]
+          - [java.lang.String, featureName]
+      # The app calls the overloads with a flags object on Android 13 and higher, and those with an int below
       - method: queryIntentActivities
-        returns: { decoder: { call: [size] } }
-      - getPackageInfo
+        params:
+          - [android.content.Intent, intent]
+          - [android.content.pm.PackageManager.ResolveInfoFlags, flags]
+      - method: queryIntentActivities
+        params:
+          - [android.content.Intent, intent]
+          - [int, flags]
+      - method: getPackageInfo
+        params:
+          - [java.lang.String, packageName]
+          - [android.content.pm.PackageManager.PackageInfoFlags, flags]
+      - method: getPackageInfo
+        params:
+          - [java.lang.String, packageName]
+          - [int, flags]
 
   # Docs: https://developer.android.com/reference/android/app/ActivityManager#getRunningServices(int)
   - javaClass: android.app.ActivityManager
     hooks:
       - method: getRunningServices
-        returns: { decoder: { call: [size] } }
+        params:
+          - [int, maxNum]
 
   # Docs: https://developer.android.com/reference/android/opengl/GLES20#glGetString(int)
   - javaClass: android.opengl.GLES20
     hooks:
       - method: glGetString
         params:
-          - [int, name, { decoder: { constant: { fields: "GL_*" } } }]
+          - [int, name, { decoder: { constant: { names: "GL_*" } } }]

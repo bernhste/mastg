@@ -1,6 +1,6 @@
 ---
 platform: android
-title: Runtime Accessibility Data Sensitivity of Sensitive Views with Frida
+title: Runtime Accessibility Data Sensitivity of Sensitive Views with frooky
 id: MASTG-DEMO-0160
 code: [kotlin]
 test: MASTG-TEST-0404
@@ -27,7 +27,7 @@ Marking a view as accessibility data sensitive only restricts accessibility serv
 1. Install the app on a device running Android 14 (API level 34) or higher (@MASTG-TECH-0005).
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device.
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145. It uses `hooks.yaml` (@MASTG-TECH-0043) to hook the relevant API calls and loads `dump_views.js` via `-l`.
-4. Tap the **Start** button.
+4. Click the **Start** button.
 5. Wait for `dump_views.js` (@MASTG-TECH-0177) to obtain the view hierarchy of the screen shortly after the app changes the hooked settings.
 6. In another terminal, use @MASTG-TECH-0178 to take a screenshot of the screen with @MASTG-TOOL-0004:
 
@@ -35,7 +35,7 @@ Marking a view as accessibility data sensitive only restricts accessibility serv
     adb exec-out screencap -p > screenshot.png
     ```
 
-7. Stop the script by pressing `Ctrl+C`.
+7. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ hooks.yaml # dump_views.js # run.sh }}
 

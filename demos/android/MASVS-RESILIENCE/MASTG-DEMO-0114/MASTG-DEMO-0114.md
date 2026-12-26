@@ -1,6 +1,6 @@
 ---
 platform: android
-title: Detecting Emulator Detection Checks with Frida
+title: Detecting Emulator Detection Checks with frooky
 id: MASTG-DEMO-0114
 code: [kotlin]
 test: MASTG-TEST-0351
@@ -27,7 +27,7 @@ Notes about the checks performed:
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and `frida-server` running on the device.
 3. Use @MASTG-TECH-0043 to trace emulator detection API calls and run `run.sh` to spawn the app with @MASTG-TOOL-0145.
 4. Open the app and grant the `READ_PHONE_STATE` and `READ_PHONE_NUMBERS` permissions when prompted, then tap **Start**.
-5. Stop the @MASTG-TOOL-0145 session by pressing `Ctrl+C`.
+5. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ hooks.yaml # run.sh }}
 

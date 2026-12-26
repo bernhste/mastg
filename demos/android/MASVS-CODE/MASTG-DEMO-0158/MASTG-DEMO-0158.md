@@ -1,6 +1,6 @@
 ---
 platform: android
-title: Runtime Use of WebViewClient URL Loading Handlers with Frida
+title: Runtime Use of WebViewClient URL Loading Handlers with frooky
 id: MASTG-DEMO-0158
 code: [kotlin]
 test: MASTG-TEST-0400
@@ -20,7 +20,7 @@ The code configures a WebView with a custom `WebViewClient` that intercepts URL 
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device.
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145.
 4. Optionally, interact with the app and tap links in the WebView to trigger further navigation.
-5. Stop the script by pressing `Ctrl+C`.
+5. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ hooks.yaml # run.sh }}
 

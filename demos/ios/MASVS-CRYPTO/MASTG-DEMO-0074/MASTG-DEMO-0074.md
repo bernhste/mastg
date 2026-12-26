@@ -1,6 +1,6 @@
 ---
 platform: ios
-title: Uses of Insecure Random Number Generation with Frooky
+title: Uses of Insecure Random Number Generation with frooky
 code: [swift]
 id: MASTG-DEMO-0074
 test: MASTG-TEST-0349
@@ -18,7 +18,7 @@ This demo uses the same sample code as in @MASTG-DEMO-0073. It demonstrates the 
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
 3. Run `run.sh` to spawn your app with @MASTG-TOOL-0145
 4. Click the **Start** button
-5. Stop the script by pressing `Ctrl+C`
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
 {{ hooks.yaml # run.sh }}
 

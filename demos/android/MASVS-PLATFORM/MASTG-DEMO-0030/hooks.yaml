@@ -1,11 +1,12 @@
 metadata:
   id: MASTG-DEMO-0030
-  name: Uses of WebViews Allowing Content Access
+  name: Uses of WebViews Allowing Content Access with frooky
   platform: Android
 
 types:
   # Show the effective settings of the WebView instead of only its class
-  android.webkit.WebView: { decoder: { call: [getSettings] } }
+  android.webkit.WebView:
+    decoder: { call: [getSettings] }
 
 hookCollections:
   # Record explicit WebSettings setter calls

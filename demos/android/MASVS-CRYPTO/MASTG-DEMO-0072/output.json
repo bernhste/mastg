@@ -2,7 +2,7 @@
   {
     "javaClass": "android.security.keystore.KeyGenParameterSpec.Builder",
     "method": "$init",
-    "hashCode": "c786565",
+    "hashCode": "4126e6b",
     "argsIn": [
       { "type": "java.lang.String", "name": "keystoreAlias", "value": "MultiPurposeKey" },
       {
@@ -21,13 +21,13 @@
     "returnValue": {
       "type": "javax.crypto.Cipher",
       "value": "javax.crypto.Cipher",
-      "hashCode": "ad01cf4"
+      "hashCode": "86df9d"
     }
   },
   {
     "javaClass": "javax.crypto.Cipher",
     "method": "init",
-    "hashCode": "ad01cf4",
+    "hashCode": "86df9d",
     "argsIn": [
       { "type": "int", "name": "opmode", "value": "ENCRYPT_MODE" },
       {
@@ -38,7 +38,7 @@
           "value": {
             "algorithm": "RSA",
             "format": "X.509",
-            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100a81d61eaa1a58b2ff8602e06c4f7d7a92ba5e08c1a93ba6a49ba301346c9eea077ea1f499e70727308650e3835643e31dd3925cd6e1d8c42ec4a741f87ba1915b0636742b9c8d505b8bdfd05c8bd81b448a37f2f604a994a5117a00facbb8ebafe4f2e77998ead739ef92f5cc4eebd2d8087b57ae4c6a6615941087b731dc2ed117028cb1055cf673d2d08906bacc2dba3e6bc87157b6b1986292facae13ebb9cbf5c38f8057c71b14a97d1a5b2f5cd1cb1e1f2398003f77ce4839a46c621e867be085541f1016f4418c543e7898d83bea8c3bd1ace0d88da7098f9cc691c413db932b8d81fec6742e8c6e300fb0577d73f13fb972cbf17192e954dcddaab1ad0203010001"
+            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100a9e61335c430f044369f3fdd4d874225585e707ce399e5aae94adc6c1514849d20e04d7cd2ced3933d35f0738df70c00c4f18804e9b3331b7f190c9d9dd39d2ae72e9463174e79baa9306b096263e4e4558e5418604ef33b4b29b71a92cf5414254f840d3388dd5315a2a45708cba35cca9ad783d4e711692d693dc78fc0c95e5c76ae498ae23455b2fabe50843905f1e77771d120d7856bf69f0e5615e32d6a24b3222db6fe328bc30f67bcd8ec9f90ca0719ba44ced297d6309fc3d465e16d586a5a45eceea0e62d257cd52328ff5acbee3a250745c092e47f79ebacf71837c0e6aa403320b7920a10d55af65ebf39cc4706b0d037d2c17d23b5ac3dd417610203010001"
           }
         }
       }
@@ -53,13 +53,13 @@
     "returnValue": {
       "type": "javax.crypto.Cipher",
       "value": "javax.crypto.Cipher",
-      "hashCode": "f0abe92"
+      "hashCode": "2408de0"
     }
   },
   {
     "javaClass": "javax.crypto.Cipher",
     "method": "init",
-    "hashCode": "f0abe92",
+    "hashCode": "2408de0",
     "argsIn": [
       { "type": "int", "name": "opmode", "value": "DECRYPT_MODE" },
       {
@@ -67,7 +67,7 @@
         "name": "key",
         "value": {
           "type": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey",
-          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@fb93f1e5"
+          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@25884dcd"
         }
       }
     ]
@@ -81,21 +81,21 @@
       "value": {
         "type": "java.security.Signature.Delegate",
         "value": "java.security.Signature.Delegate",
-        "hashCode": "e1231de"
+        "hashCode": "650a80c"
       }
     }
   },
   {
     "javaClass": "java.security.Signature",
     "method": "initSign",
-    "hashCode": "e1231de",
+    "hashCode": "650a80c",
     "argsIn": [
       {
         "type": "java.security.PrivateKey",
         "name": "privateKey",
         "value": {
           "type": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey",
-          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@fb93f1e5"
+          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@25884dcd"
         }
       }
     ]
@@ -109,14 +109,14 @@
       "value": {
         "type": "java.security.Signature.Delegate",
         "value": "java.security.Signature.Delegate",
-        "hashCode": "5ce168c"
+        "hashCode": "fa03b6a"
       }
     }
   },
   {
     "javaClass": "java.security.Signature",
     "method": "initVerify",
-    "hashCode": "5ce168c",
+    "hashCode": "fa03b6a",
     "argsIn": [
       {
         "type": "java.security.PublicKey",
@@ -126,7 +126,7 @@
           "value": {
             "algorithm": "RSA",
             "format": "X.509",
-            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100a81d61eaa1a58b2ff8602e06c4f7d7a92ba5e08c1a93ba6a49ba301346c9eea077ea1f499e70727308650e3835643e31dd3925cd6e1d8c42ec4a741f87ba1915b0636742b9c8d505b8bdfd05c8bd81b448a37f2f604a994a5117a00facbb8ebafe4f2e77998ead739ef92f5cc4eebd2d8087b57ae4c6a6615941087b731dc2ed117028cb1055cf673d2d08906bacc2dba3e6bc87157b6b1986292facae13ebb9cbf5c38f8057c71b14a97d1a5b2f5cd1cb1e1f2398003f77ce4839a46c621e867be085541f1016f4418c543e7898d83bea8c3bd1ace0d88da7098f9cc691c413db932b8d81fec6742e8c6e300fb0577d73f13fb972cbf17192e954dcddaab1ad0203010001"
+            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100a9e61335c430f044369f3fdd4d874225585e707ce399e5aae94adc6c1514849d20e04d7cd2ced3933d35f0738df70c00c4f18804e9b3331b7f190c9d9dd39d2ae72e9463174e79baa9306b096263e4e4558e5418604ef33b4b29b71a92cf5414254f840d3388dd5315a2a45708cba35cca9ad783d4e711692d693dc78fc0c95e5c76ae498ae23455b2fabe50843905f1e77771d120d7856bf69f0e5615e32d6a24b3222db6fe328bc30f67bcd8ec9f90ca0719ba44ced297d6309fc3d465e16d586a5a45eceea0e62d257cd52328ff5acbee3a250745c092e47f79ebacf71837c0e6aa403320b7920a10d55af65ebf39cc4706b0d037d2c17d23b5ac3dd417610203010001"
           }
         }
       }

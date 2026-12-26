@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0027
-  name: Runtime Use of KeyguardManager.isDeviceSecure and BiometricManager.canAuthenticate APIs
+  name: Runtime Use of KeyguardManager.isDeviceSecure and BiometricManager.canAuthenticate APIs with frooky
   platform: Android
 
 settings:
@@ -20,4 +20,5 @@ hookCollections:
       - method: canAuthenticate
         params:
           - [int, authenticators, { decoder: { bitmask: { class: android.hardware.biometrics.BiometricManager.Authenticators } } }]
-        returns: { decoder: { constant: { fields: "BIOMETRIC_*" } } }
+        returns:
+          decoder: { constant: { names: "BIOMETRIC_*" } }

@@ -25,8 +25,8 @@ The `Info.plist` declares a single purpose string, `NSLocationWhenInUseUsageDesc
 5. Install the app on a device using @MASTG-TECH-0056.
 6. Make sure @MASTG-TOOL-0145 is installed on your machine and `frida-server` is running on the device.
 7. Run `run_frooky.sh` to spawn the app with @MASTG-TOOL-0145 (@MASTG-TECH-0095).
-8. Tap the **Start** button to trigger the countdown and observe the location access in the background.
-9. Stop the script by pressing `Ctrl+C`.
+8. Click the **Start** button to trigger the countdown and observe the location access in the background.
+9. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ run_frooky.sh # hooks.yaml }}
 

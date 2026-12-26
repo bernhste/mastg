@@ -24,7 +24,7 @@ The sensitive data is stored using `localStorage.setItem` in the inline HTML loa
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145
 4. Click the **Start** button in the app
 5. Wait for @MASTG-TOOL-0145 to capture the WebView cleanup calls after the countdown finishes
-6. Stop the script by pressing `Ctrl+C`
+6. Stop frooky by pressing `Ctrl+C` or `q`
 7. Use @MASTG-TECH-0002 to search the contents of the `/data/data/<app_package>/app_webview/` directory for the sensitive data used in the WebView.
 
 {{ hooks.yaml # run.sh }}

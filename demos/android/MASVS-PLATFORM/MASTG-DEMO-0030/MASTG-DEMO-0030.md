@@ -1,6 +1,6 @@
 ---
 platform: android
-title: Uses of WebViews Allowing Content Access with Frida
+title: Uses of WebViews Allowing Content Access with frooky
 id: MASTG-DEMO-0030
 code: [kotlin]
 test: MASTG-TEST-0251
@@ -52,7 +52,7 @@ A simple Python server that listens for incoming requests on port 5001 and logs 
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145
 4. Click the **Start** button
-5. Stop the script by pressing `Ctrl+C`
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
 {{ hooks.yaml # run.sh }}
 

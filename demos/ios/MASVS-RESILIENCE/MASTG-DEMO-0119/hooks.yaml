@@ -5,6 +5,7 @@ metadata:
 
 hookCollections:
   # Block connections to Frida's default port (27042) by overriding connect() to return -1
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/connect.2.html
   - module: libsystem_kernel.dylib
     hooks:
       - symbol: connect
@@ -15,6 +16,7 @@ hookCollections:
         returns: [int, { set: -1 }]
 
   # Extract plaintext from CCCrypt once detection is bypassed
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/CCCrypt.3cc.html
   - module: libcommonCrypto.dylib
     hooks:
       - CCCrypt

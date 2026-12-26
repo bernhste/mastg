@@ -4,7 +4,6 @@ metadata:
   platform: Android
 
 settings:
-  maxLength: 200
   callerFilter: { startsWith: org.owasp.mastestapp. }
 
 hookCollections:
@@ -13,7 +12,9 @@ hookCollections:
   - javaClass: java.io.BufferedReader
     hooks:
       - method: readLine
-        returns: { returnFilter: { matches: "[Ff]rida|[Gg]adget" }, set: "" }
+        returns:
+          returnFilter: { matches: "[Ff]rida|[Gg]adget" }
+          set: ""
 
   # Extract plaintext from Cipher.doFinal once detection is bypassed
   # Docs: https://developer.android.com/reference/javax/crypto/Cipher

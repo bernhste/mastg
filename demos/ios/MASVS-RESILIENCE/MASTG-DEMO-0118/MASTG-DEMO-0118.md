@@ -28,7 +28,7 @@ This sample encrypts and decrypts a sensitive API key using CommonCrypto's `CCCr
 1. Install the app on a device (@MASTG-TECH-0056).
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and frida-server running on the device.
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145 and record the verbose output, which includes how the app terminated.
-4. Tap the **Start** button.
+4. Click the **Start** button.
 5. Observe that the app terminates before the hooks can capture any data.
 
 {{ hooks.yaml # run.sh }}

@@ -1,9 +1,12 @@
 metadata:
   id: MASTG-DEMO-0074
-  name: Uses of Insecure Random Number Generation
+  name: Uses of Insecure Random Number Generation with frooky
   platform: iOS
 
 hookCollections:
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/rand.3.html
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/drand48.3.html
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/arc4random.3.html
   - module: libsystem_c.dylib
     settings:
       callerFilter: { startsWith: MASTestApp }
@@ -22,6 +25,7 @@ hookCollections:
           - [uint32_t, upper_bound]
         returns: uint32_t
 
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/open.2.html
   - module: libsystem_kernel.dylib
     hooks:
       - symbol: open
@@ -36,6 +40,7 @@ hookCollections:
     hooks:
       - SecRandomCopyBytes
 
+  # Docs: https://github.com/apple-oss-distributions/CommonCrypto/blob/main/include/CommonRandom.h
   - module: libcommonCrypto.dylib
     settings:
       callerFilter: { startsWith: MASTestApp }

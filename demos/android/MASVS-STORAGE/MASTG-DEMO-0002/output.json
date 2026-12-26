@@ -13,7 +13,7 @@
     "returnValue": {
       "type": "int",
       "value": {
-        "fd": 128,
+        "fd": 132,
         "path": "/storage/emulated/0/Android/data/org.owasp.mastestapp/files/secret.txt"
       }
     },
@@ -34,6 +34,7 @@
   {
     "javaClass": "android.content.ContentResolver",
     "method": "insert",
+    "hashCode": "c26dc1d",
     "argsIn": [
       {
         "type": "android.net.Uri",
@@ -47,7 +48,7 @@
         "type": "android.content.ContentValues",
         "name": "values",
         "value": {
-          "_display_name": { "type": "java.lang.String", "value": "secretFile90.txt" },
+          "_display_name": { "type": "java.lang.String", "value": "secretFile18.txt" },
           "mime_type": { "type": "java.lang.String", "value": "text/plain" },
           "relative_path": { "type": "java.lang.String", "value": "Download" }
         }
@@ -57,7 +58,7 @@
       "type": "android.net.Uri",
       "value": {
         "type": "android.net.Uri.HierarchicalUri",
-        "value": "content://media/external/downloads/23"
+        "value": "content://media/external/downloads/37"
       }
     },
     "stackTrace": {

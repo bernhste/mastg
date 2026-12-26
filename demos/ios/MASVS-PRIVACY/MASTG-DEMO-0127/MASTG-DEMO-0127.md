@@ -20,8 +20,8 @@ This runtime demo traces representative HealthKit APIs associated with the `com.
 2. Install the app on a device (@MASTG-TECH-0056).
 3. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device.
 4. Run `run_frooky.sh` to spawn the app with @MASTG-TOOL-0145.
-5. Tap the **Start** button to exercise the sample flow.
-6. Stop the script by pressing `Ctrl+C`.
+5. Click the **Start** button to exercise the sample flow.
+6. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ run.sh # hooks.yaml # run_frooky.sh }}
 

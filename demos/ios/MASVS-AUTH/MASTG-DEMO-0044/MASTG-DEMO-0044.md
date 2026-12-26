@@ -1,6 +1,6 @@
 ---
 platform: ios
-title: Runtime Use of kSecAccessControlUserPresence with Frida
+title: Runtime Use of kSecAccessControlUserPresence with frooky
 id: MASTG-DEMO-0044
 code: [swift]
 test: MASTG-TEST-0269
@@ -18,7 +18,7 @@ This demo uses the same sample as @MASTG-DEMO-0043.
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
 3. Run `run.sh` to spawn your app with @MASTG-TOOL-0145
 4. Click the **Start** button
-5. Stop the script by pressing `Ctrl+C`
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
 {{ hooks.yaml # run.sh }}
 

@@ -5,6 +5,7 @@ metadata:
 
 hookCollections:
   # Capture stdout (fd 1) and stderr (fd 2) writes
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/write.2.html
   - module: libsystem_kernel.dylib
     hooks:
       - symbol: write
@@ -14,6 +15,8 @@ hookCollections:
           - [size_t, count]
 
   # Capture C stdio output used by Swift print / debugPrint
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/fwrite.3.html
+  # Docs: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/puts.3.html
   - module: libsystem_c.dylib
     hooks:
       - symbol: fwrite
@@ -28,6 +31,7 @@ hookCollections:
       - fputs
 
   # Capture NSLog / NSLogv format strings
+  # Docs: https://developer.apple.com/documentation/foundation/nslog?language=objc
   - module: Foundation
     hooks:
       - symbol: NSLog
@@ -38,6 +42,7 @@ hookCollections:
           - [CFStringRef, format]
 
   # Capture unified logging calls originating directly from MASTestApp
+  # Docs: https://developer.apple.com/documentation/os/os_log?language=objc
   - module: libsystem_trace.dylib
     settings:
       callerFilter: { startsWith: MASTestApp }

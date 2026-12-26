@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0099
-  name: Runtime Monitoring of WebView File Access
+  name: Runtime Monitoring of WebView File Access with frooky
   platform: iOS
 
 hookCollections:

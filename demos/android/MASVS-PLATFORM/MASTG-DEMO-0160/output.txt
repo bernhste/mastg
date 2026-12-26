@@ -1,5 +1,5 @@
 
-   ___    ____                                Frooky v0.13.0b3
+   ___    ____                                Frooky v0.13.0b6
   / __\  / _  |    _     _    _  _   _   _    
  / _\   | (_) |  / _ \ / _ \ | / /  | | | |   Frida host:   v17.32.3
 / /     / / | | | (_) | (_) ||  <   | |_| |   Frida device: v17.32.3
@@ -12,12 +12,12 @@
                                               
                                               Keys:    R reload  S stats  E events  ^C stop
 
-18:48:35  WARN   A -l script uses frida-java-bridge: if it hooks a Java method also declared in your hook files, the later hook 
+15:22:18  WARN   A -l script uses frida-java-bridge: if it hooks a Java method also declared in your hook files, the later hook 
                  replaces the earlier one.
-18:48:36  INFO   Hooks ready: 2 hooked
-18:48:44  INFO   [dump_views.js] 
+15:22:19  INFO   Hooks ready: 2 hooked
+15:22:23  INFO   [dump_views.js] 
                  [*] View hierarchy of org.owasp.mastestapp.MainActivity:
-18:48:44  INFO   [dump_views.js] com.android.internal.policy.DecorView isAccessibilityDataSensitive=false 
+15:22:23  INFO   [dump_views.js] com.android.internal.policy.DecorView isAccessibilityDataSensitive=false 
                  filterTouchesWhenObscured=false
                    android.widget.LinearLayout isAccessibilityDataSensitive=false filterTouchesWhenObscured=false
                      android.view.ViewStub id=action_mode_bar_stub isAccessibilityDataSensitive=false filterTouchesWhenObscured=false
@@ -42,9 +42,9 @@
                  filterTouchesWhenObscured=false
                          android.widget.Button text="Cancel" isAccessibilityDataSensitive=false filterTouchesWhenObscured=false
                    androidx.activity.EdgeToEdge$enableEdgeToEdge$1$2 isAccessibilityDataSensitive=false filterTouchesWhenObscured=false
-18:48:44  INFO   [dump_views.js] 
+15:22:23  INFO   [dump_views.js] 
                  [*] Finished dumping the view hierarchy.
-   # Hooks   2  │  Last Event android.view.View.setAccessibilityDataSensitive  # Events       4  │  Event Rate     0/s  │  Running 00:13 
+   # Hooks   2  │  Last Event android.view.View.setAccessibilityDataSensitive  # Events       4  │  Event Rate     0/s  │  Running 00:17 
   Stopped: stopped by user (Ctrl+C)
   Hooks: 2 hooked
   Events captured: 4

@@ -1,6 +1,6 @@
 ---
 platform: android
-title: Detecting StrictMode Uses with Frida
+title: Detecting StrictMode Uses with frooky
 id: MASTG-DEMO-0038
 code: [kotlin]
 test: MASTG-TEST-0264
@@ -18,7 +18,7 @@ This sample demonstrates the detection of `StrictMode` uses at runtime using @MA
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145
 4. Click the **Start** button
-5. Stop the script by pressing `Ctrl+C`
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
 {{ hooks.yaml # run.sh }}
 

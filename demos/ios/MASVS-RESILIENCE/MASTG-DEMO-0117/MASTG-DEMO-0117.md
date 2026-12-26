@@ -1,6 +1,6 @@
 ---
 platform: ios
-title: Extracting Sensitive Data from CCCrypt via Frida Hooking
+title: Extracting Sensitive Data from CCCrypt via frooky Hooking
 code: [swift]
 id: MASTG-DEMO-0117
 test: MASTG-TEST-0354
@@ -28,8 +28,8 @@ This sample encrypts and decrypts a sensitive API key using CommonCrypto's `CCCr
 1. Install the app on a device (@MASTG-TECH-0056).
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and frida-server running on the device.
 3. Run `run.sh` to spawn the app with @MASTG-TOOL-0145.
-4. Tap the **Start** button.
-5. Stop the script by pressing `Ctrl+C`.
+4. Click the **Start** button.
+5. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ hooks.yaml # run.sh }}
 

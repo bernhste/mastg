@@ -1,6 +1,6 @@
 metadata:
   id: MASTG-DEMO-0160
-  name: Runtime Accessibility Data Sensitivity of Sensitive Views
+  name: Runtime Accessibility Data Sensitivity of Sensitive Views with frooky
   platform: Android
 
 settings:
@@ -9,12 +9,12 @@ settings:
   callerFilter: { startsWith: org.owasp.mastestapp. }
 
 hookCollections:
-  # Docs: https://developer.android.com/reference/android/view/View#setAccessibilityDataSensitive(int)
+  # Docs: https://developer.android.com/reference/android/view/View
   - javaClass: android.view.View
     hooks:
       - method: setAccessibilityDataSensitive
         params:
-          - [int, mode, { decoder: { constant: { fields: "ACCESSIBILITY_DATA_SENSITIVE_*" } } }]
+          - [int, accessibilityDataSensitive, { decoder: { constant: { names: "ACCESSIBILITY_DATA_SENSITIVE_*" } } }]
       - method: setFilterTouchesWhenObscured
         params:
-          - [boolean, filter]
+          - [boolean, enabled]
