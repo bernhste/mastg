@@ -1,5 +1,5 @@
 
-   ___    ____                                Frooky v0.13.0b5
+   ___    ____                                Frooky v0.13.0b6
   / __\  / _  |    _     _    _  _   _   _    
  / _\   | (_) |  / _ \ / _ \ | / /  | | | |   Frida host:   v17.32.3
 / /     / / | | | (_) | (_) ||  <   | |_| |   Frida device: v17.32.3
@@ -12,14 +12,14 @@
                                               
                                               Keys:    R reload  S stats  E events  ^C stop
 
-09:53:54  INFO   Agent init: Android (linux/arm64), pid 3828, Frida 17.32.3
-09:53:54  INFO   Parsed hooks.yaml: 1 Java hook, 1 to resolve
-09:53:54  INFO   Resolving 1 Java hook in 1 class (hooks.yaml)
-09:53:54  INFO   Hooked javax.crypto.Cipher.doFinal(byte[]) (hooks.yaml)
-09:53:54  INFO   Loaded hooks.yaml: 1 new; hooked 1 method
-09:53:54  INFO   Hooks ready: 1 hooked
-09:53:54  INFO   targetReady: the app's code is loaded and about to run, installing the hooks that waited for it
-09:53:55  INFO   The app tries to end itself: kill(3828, SIGKILL)
+15:07:02  INFO   Agent init: Android (linux/x64), pid 24311, Frida 17.32.3
+15:07:02  INFO   Parsed hooks.yaml: 1 Java hook, 1 to resolve
+15:07:02  INFO   Resolving 1 Java hook in 1 class (hooks.yaml)
+15:07:02  INFO   Hooked javax.crypto.Cipher.doFinal(byte[]) (hooks.yaml)
+15:07:02  INFO   Loaded hooks.yaml: 1 new; hooked 1 method
+15:07:02  INFO   targetReady: the app's code is loaded and about to run, installing the hooks that waited for it
+15:07:02  INFO   Hooks ready: 1 hooked
+15:07:02  INFO   The app tries to end itself: kill(24311, SIGKILL)
                  Java stack trace:
                    android.os.Process.sendSignal (Process.java:-2)
                    android.os.Process.killProcess (Process.java:1377)
@@ -31,9 +31,9 @@
                    androidx.compose.runtime.internal.ComposableLambdaImpl.invoke (ComposableLambda.kt:52)
                    androidx.compose.ui.platform.ComposeView.Content (ComposeView.android.kt:615)
                    androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0 (ComposeView.android.kt:335)
-09:53:56  INFO   Session detached: process-terminated (pid 3828), 1.8 s after spawn, 1.1 s after hooks ready
-09:53:56  INFO   No crash reported by Frida or the agent
- # Hooks   1  │  Last Event Waiting for events...                            # Events       0  │  Event Rate     0/s  │  Running 00:02 
+15:07:03  INFO   Session detached: process-terminated (pid 24311), 1.1 s after spawn, 0.6 s after hooks ready
+15:07:03  INFO   No crash reported by Frida or the agent
+ # Hooks   1  │  Last Event Waiting for events...                            # Events       0  │  Event Rate     0/s  │  Running 00:01 
   Stopped: Process terminated
   If the app crashed, for the crash report run: adb logcat -d -b crash
   If the app stopped responding (ANR), run: adb logcat -d -b events | grep am_anr

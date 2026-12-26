@@ -24,7 +24,7 @@ For the sake of this demo, we pretend that the app is published on Google Play a
 3. Run `run.sh` to spawn the app with Frida
 4. Select a blood type from the dropdown
 5. Click the **Start** button
-6. Stop the script by pressing `Ctrl+C` and/or `q` to quit the Frida CLI
+6. Stop frooky by pressing `Ctrl+C` or `q`
 
 {{ hooks.yaml # run.sh }}
 

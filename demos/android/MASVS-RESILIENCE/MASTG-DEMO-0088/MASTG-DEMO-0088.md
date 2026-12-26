@@ -8,20 +8,21 @@ test: MASTG-TEST-0325
 
 ## Sample
 
-This demo shows how to detect root detection mechanisms at runtime using Frooky. The sample app from @MASTG-DEMO-0087 implements multiple root detection checks.
+This demo shows how to detect root detection mechanisms at runtime using frooky. The sample app from @MASTG-DEMO-0087 implements multiple root detection checks.
 
 {{ ../MASTG-DEMO-0087/MastgTest.kt }}
 
 ## Steps
 
-1. Ensure the target app is installed on the device and frida-server is running.
-2. Run @MASTG-TOOL-0145 with the hooks configuration to monitor root detection methods.
+1. Install the app on a device (@MASTG-TECH-0005)
+2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
+3. Run `run.sh` to spawn the app with Frida
+4. Click the **Start** button
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
-{{ run.sh }}
+The hooks monitor common root detection methods:
 
-The hooks configuration monitors common root detection methods:
-
-{{ hooks.yaml }}
+{{ hooks.yaml # run.sh }}
 
 ## Observation
 

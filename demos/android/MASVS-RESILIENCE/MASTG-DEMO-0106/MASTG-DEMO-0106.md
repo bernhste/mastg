@@ -26,7 +26,7 @@ This sample encrypts and decrypts a sensitive API key using AES/GCM via the Andr
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
 3. Run `run.sh` to spawn the app with Frida
 4. Click the **Start** button
-5. Stop the script by pressing `Ctrl+C` and/or `q` to quit the Frida CLI
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
 {{ hooks.yaml # run.sh }}
 

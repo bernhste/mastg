@@ -2,70 +2,65 @@
   {
     "javaClass": "android.app.SharedPreferencesImpl.EditorImpl",
     "method": "putString",
+    "hashCode": "8f1c71c",
     "argsIn": [
       {
         "type": "java.lang.String",
         "name": "key",
-        "value": "ATNcdOeioLbhW25mFKdB9MO+76wfYwAQ5DfAHkfk9MWiNkaE"
+        "value": "AVkqqQUaHk+s34OVQGGM3AqdwnnRlpFtLPyEaSBl7S0Cndoe"
       },
       {
         "type": "java.lang.String",
         "name": "value",
-        "value": "AQc70cJMcWEcA+2c0AoUghTlQCA1/m3uq23wElr2Lm88Lfi1cAenW25cGIkjYwSxd2T3K+JDKlzCMKD1hQ=="
+        "value": "ASlEqeT/D/3W+jS02K9UkXguChnWmESbWp+xg/5QYZ0ZE34zBchUPJmtJirXD6ymM4dfyOWAgedTjsFABQ=="
       }
     ],
     "returnValue": {
       "type": "android.content.SharedPreferences.Editor",
-      "value": {
-        "type": "android.app.SharedPreferencesImpl.EditorImpl",
-        "value": "android.app.SharedPreferencesImpl.EditorImpl",
-        "hashCode": "5447f25"
-      }
+      "value": "android.app.SharedPreferencesImpl.EditorImpl",
+      "hashCode": "8f1c71c"
     }
   },
   {
     "javaClass": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
     "method": "putString",
+    "hashCode": "5447f25",
     "argsIn": [
       { "type": "java.lang.String", "name": "key", "value": "EncryptedAWSKey" },
       { "type": "java.lang.String", "name": "value", "value": "AKIAABCDEFGHIJKLMNOP" }
     ],
     "returnValue": {
       "type": "android.content.SharedPreferences.Editor",
-      "value": {
-        "type": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
-        "value": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
-        "hashCode": "88598fa"
-      }
+      "value": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
+      "hashCode": "5447f25"
     }
   },
   {
     "javaClass": "android.app.SharedPreferencesImpl.EditorImpl",
     "method": "putString",
+    "hashCode": "8f1c71c",
     "argsIn": [
       {
         "type": "java.lang.String",
         "name": "key",
-        "value": "ATNcdOenTuPXfl++w1mkgz/0WmUcKjOlRYA6EGqp3gw="
+        "value": "AVkqqQXztP+WTkJyJwZhPcqPRAf0BF9XE01kxByKORE="
       },
       {
         "type": "java.lang.String",
         "name": "value",
-        "value": "AQc70cJFZjPO4sTjuwEHG4jLP5g0fvD9vO8lhsKnIDX2cyQvpNQrY05KirJRWPRmzK/ESzdqSzSBBhbvLBuHLAxtzlxaOfY8lTOF6DBPKK2s"
+        "value": "ASlEqeQ1Mthv73RNhqjavMYzweR0obQaRiYzG1cyLvZ2t+bs6TIB3AAZJhrAOrCMXcfL8LLw1Ufg2vlXujdkSTW9Zy+sVEXRsEW+vkYizDot"
       }
     ],
     "returnValue": {
       "type": "android.content.SharedPreferences.Editor",
-      "value": {
-        "type": "android.app.SharedPreferencesImpl.EditorImpl",
-        "value": "android.app.SharedPreferencesImpl.EditorImpl",
-        "hashCode": "5447f25"
-      }
+      "value": "android.app.SharedPreferencesImpl.EditorImpl",
+      "hashCode": "8f1c71c"
     }
   },
   {
     "javaClass": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
     "method": "putString",
+    "hashCode": "5447f25",
     "argsIn": [
       { "type": "java.lang.String", "name": "key", "value": "GitHubToken" },
       {
@@ -76,40 +71,36 @@
     ],
     "returnValue": {
       "type": "android.content.SharedPreferences.Editor",
-      "value": {
-        "type": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
-        "value": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
-        "hashCode": "88598fa"
-      }
+      "value": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
+      "hashCode": "5447f25"
     }
   },
   {
     "javaClass": "android.app.SharedPreferencesImpl.EditorImpl",
     "method": "putString",
+    "hashCode": "8f1c71c",
     "argsIn": [
       {
         "type": "java.lang.String",
         "name": "key",
-        "value": "ATNcdOdJBoNBVtXUBWPvcLpyVsn5FFg98u0JLPwA4Lz8EQ=="
+        "value": "AVkqqQV4Y2BlDw4A619lZ1+WhclPo53eeDuXht/Fswiufw=="
       },
       {
         "type": "java.lang.String",
         "name": "value",
-        "value": "AQc70cIY2up9VkmKEmri4Fexz+fz7YV27kOgrQLrWRfDI5bAR2jHNxPsNIqw5KVddlSC9UBjjEA3CRro1FYqxlJH9qQnSrORIKcit5bhhEUNwwPr+hHG9rcgKuMicQCM4vYvCIdBqqRcsVV8JpSQI21rLlwRAUN6DznVJrf+6xuEzX3lRvTq3wciMJlrnVK3QTWDBc43/i7d4WGOcDsITFIe6LftcN0sNcJivC9xYHENkQNfLqBfNbNNEisNFZBsVqKdieIHGLc1amzXN6U86OZahwuaWL3x9O76saZolt8zThS480Uxa0BEctuuVVh+D5R0VAw7AaB35SPx++yxZuAsYaszOmb3Cd7nWfjR5KcpxaQ="
+        "value": "ASlEqeSx1Oywly6ZXFFBnZzJ4oF49/TOq6Nrf+uAWdhHROMyTQKvGLLai9D87BiMmPTT1XO3rfkDZIuQYkyTy/n2wlkb47LbDYjFPE4XD5KVJkRJ+N43sGA7V51zVZJ+fhRisDSv5NkuL8mj13ObcxzPbwCY3hIB7Hoy7J9tRuEqrD2Qvpsj6Z4WuoXhYQDBdSxGbLJvpbL5a0VeRAvwwcDQFAdmGdnxO0zODRgmC57F9//14K5NyL2l5GCQmOlB92mLc/+qzWs2avN+WwJQdFFGkxlQW19z6p0+79WX0TAP/XMZyfIa65EuvlrZwZZdxk9H7ORMDZbIIFsMDUWrcIxIRm3Mo6cLGIZX7G7u0Q/olv0="
       }
     ],
     "returnValue": {
       "type": "android.content.SharedPreferences.Editor",
-      "value": {
-        "type": "android.app.SharedPreferencesImpl.EditorImpl",
-        "value": "android.app.SharedPreferencesImpl.EditorImpl",
-        "hashCode": "5447f25"
-      }
+      "value": "android.app.SharedPreferencesImpl.EditorImpl",
+      "hashCode": "8f1c71c"
     }
   },
   {
     "javaClass": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
     "method": "putStringSet",
+    "hashCode": "5447f25",
     "argsIn": [
       { "type": "java.lang.String", "name": "key", "value": "preSharedKeys" },
       {
@@ -132,11 +123,8 @@
     ],
     "returnValue": {
       "type": "android.content.SharedPreferences.Editor",
-      "value": {
-        "type": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
-        "value": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
-        "hashCode": "88598fa"
-      }
+      "value": "androidx.security.crypto.EncryptedSharedPreferences.Editor",
+      "hashCode": "5447f25"
     }
   }
 ]

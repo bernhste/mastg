@@ -24,7 +24,7 @@ The app reads `OpenableColumns.DISPLAY_NAME` from the returned `ContentProvider`
 2. Make sure @MASTG-TOOL-0145 can connect to the app, for example via frida-server or Frida Gadget.
 3. Use @MASTG-TECH-0043 by running `run.sh` with @MASTG-TOOL-0145 to hook the relevant API calls.
 4. Exercise the app to trigger a flow that requests data from another app through an implicit intent.
-5. Stop the script by pressing `Ctrl+C` and/or `q` to quit the Frida CLI.
+5. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ hooks.yaml # run.sh }}
 

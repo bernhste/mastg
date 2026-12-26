@@ -2,37 +2,45 @@
   {
     "javaClass": "android.security.keystore.KeyProtection.Builder",
     "method": "setBlockModes",
+    "hashCode": "4eb0448",
     "argsIn": [{ "type": "java.lang.String[]", "value": ["ECB"] }],
     "returnValue": {
       "type": "android.security.keystore.KeyProtection.Builder",
-      "value": { "mBlockModes": ["ECB"], "mRandomizedEncryptionRequired": true }
+      "value": "android.security.keystore.KeyProtection.Builder",
+      "hashCode": "4eb0448"
     }
   },
   {
     "javaClass": "android.security.keystore.KeyProtection.Builder",
     "method": "setBlockModes",
+    "hashCode": "ad01cf4",
     "argsIn": [{ "type": "java.lang.String[]", "value": ["ECB"] }],
     "returnValue": {
       "type": "android.security.keystore.KeyProtection.Builder",
-      "value": { "mBlockModes": ["ECB"], "mRandomizedEncryptionRequired": true }
+      "value": "android.security.keystore.KeyProtection.Builder",
+      "hashCode": "ad01cf4"
     }
   },
   {
     "javaClass": "android.security.keystore.KeyProtection.Builder",
     "method": "setRandomizedEncryptionRequired",
+    "hashCode": "ad01cf4",
     "argsIn": [{ "type": "boolean", "value": false }],
     "returnValue": {
       "type": "android.security.keystore.KeyProtection.Builder",
-      "value": { "mBlockModes": ["ECB"], "mRandomizedEncryptionRequired": false }
+      "value": "android.security.keystore.KeyProtection.Builder",
+      "hashCode": "ad01cf4"
     }
   },
   {
     "javaClass": "android.security.keystore.KeyGenParameterSpec.Builder",
     "method": "setBlockModes",
+    "hashCode": "c26dc1d",
     "argsIn": [{ "type": "java.lang.String[]", "value": ["ECB"] }],
     "returnValue": {
       "type": "android.security.keystore.KeyGenParameterSpec.Builder",
-      "value": { "mBlockModes": ["ECB"], "mRandomizedEncryptionRequired": true }
+      "value": "android.security.keystore.KeyGenParameterSpec.Builder",
+      "hashCode": "c26dc1d"
     }
   }
 ]

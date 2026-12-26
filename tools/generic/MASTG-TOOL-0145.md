@@ -1,11 +1,11 @@
 ---
-title: Frooky
+title: frooky
 platform: generic
 source: https://github.com/frooky-org/frooky
 hosts: [ windows, linux, macOS ]
 ---
 
-Frooky is a Frida-based dynamic analysis tool for Android and iOS applications. It enables security researchers to instrument mobile apps using YAML-based hook files, providing a declarative approach to method interception without writing custom Frida scripts.
+frooky is a Frida-based dynamic analysis tool for Android and iOS applications. It enables security researchers to instrument mobile apps using YAML-based hook files, providing a declarative approach to method interception without writing custom Frida scripts.
 
 ## Capabilities
 
@@ -23,15 +23,15 @@ Frooky is a Frida-based dynamic analysis tool for Android and iOS applications. 
 
 ## Installation
 
-Frooky requires Python 3.12 or later.
+frooky requires Python 3.12 or later.
 
 !!! warning
-    The YAML hook files used in the MASTG require Frooky 0.13.0b5 or later, which isn't available on PyPI yet. `pip install frooky` installs an older version that doesn't support them.
+    The YAML hook files used in the MASTG require frooky 0.13.0b6 or later, which isn't available on PyPI yet. `pip install frooky` installs an older version that doesn't support them.
 
 Until then, build and install it from source. This requires [uv](https://docs.astral.sh/uv/) and [Node.js](https://nodejs.org/):
 
 ```bash
-git clone --branch v0.13.0b5 https://github.com/frooky-org/frooky.git
+git clone --branch v0.13.0b6 https://github.com/frooky-org/frooky.git
 cd frooky
 uv sync
 uv run scripts/compile_agent.py
@@ -58,10 +58,10 @@ Check hook files without a device or app:
 frooky --validate hooks.yaml
 ```
 
-By default, Frooky writes the captured events and information about the session to `output.ndjson`, one JSON record per line. To write only the events with their essential fields as a readable JSON array to `output.json`, use `--minimal` and `--format json`:
+By default, frooky writes the captured events and information about the session to `output.ndjson`, one JSON record per line. To write only the events with their essential fields as a readable JSON array to `output.json`, use `--minimal` and `--format json`:
 
 ```bash
 frooky -U -f com.example.app --minimal --format json hooks.yaml
 ```
 
-Refer to the [official documentation](https://github.com/frooky-org/frooky/blob/v0.13.0b5/docs/README.md) for more details on command-line options and hook files.
+Refer to the [official documentation](https://github.com/frooky-org/frooky/blob/v0.13.0b6/docs/README.md) for more details on command-line options and hook files.

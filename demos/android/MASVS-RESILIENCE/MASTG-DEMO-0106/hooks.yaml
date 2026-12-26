@@ -7,6 +7,7 @@ settings:
   maxLength: 40 # Long enough to show the API key in full
 
 hookCollections:
+  # Docs: https://developer.android.com/reference/javax/crypto/Cipher
   - javaClass: javax.crypto.Cipher
     hooks:
       - doFinal

@@ -340,8 +340,8 @@ Use a **numbered list** for multi-step or interactive workflows (for example, dy
 1. Install the app on a device (@MASTG-TECH-0005).
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device.
 3. Run `run.sh` to spawn the app with Frida.
-4. Tap the **Start** button.
-5. Stop the script by pressing `Ctrl+C` and/or `q` to quit the Frida CLI.
+4. Click the **Start** button.
+5. Stop frooky by pressing `Ctrl+C` or `q`.
 
 {{ hooks.yaml # run.sh }}
 ```

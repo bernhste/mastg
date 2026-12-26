@@ -2,19 +2,21 @@
   {
     "javaClass": "javax.crypto.Cipher",
     "method": "doFinal",
+    "hashCode": "b8dbe61",
     "argsIn": [{ "type": "byte[]", "value": "sk-OWASP-MAS-SuperSecretKey-1234567890" }],
     "returnValue": {
       "type": "byte[]",
-      "value": "0x67eb4cb4e87608a69f05b2dc071aacee317b120b44cb59bacb45f885270e722ac6859fccdb5cee80..."
+      "value": "0x60f21bfb9c5550da3161f4703035e46ad1586ba14b5000b66f6280f2ed4310937220c2a148611be6..."
     }
   },
   {
     "javaClass": "javax.crypto.Cipher",
     "method": "doFinal",
+    "hashCode": "b61cd86",
     "argsIn": [
       {
         "type": "byte[]",
-        "value": "0x67eb4cb4e87608a69f05b2dc071aacee317b120b44cb59bacb45f885270e722ac6859fccdb5cee80..."
+        "value": "0x60f21bfb9c5550da3161f4703035e46ad1586ba14b5000b66f6280f2ed4310937220c2a148611be6..."
       }
     ],
     "returnValue": { "type": "byte[]", "value": "sk-OWASP-MAS-SuperSecretKey-1234567890" }

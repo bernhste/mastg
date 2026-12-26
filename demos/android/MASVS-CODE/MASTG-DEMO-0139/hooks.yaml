@@ -9,12 +9,17 @@ settings:
   callerFilter: { equals: org.owasp.mastestapp.VulnerableActivity.onActivityResult }
 
 hookCollections:
+  # Docs: https://developer.android.com/reference/java/io/File#File(java.io.File,%20java.lang.String)
   - javaClass: java.io.File
     hooks:
       - method: $init
-        params: [[ java.io.File, parent ], [ java.lang.String, child ]]
+        params:
+          - [java.io.File, parent]
+          - [java.lang.String, child]
 
+  # Docs: https://developer.android.com/reference/java/io/FileOutputStream#FileOutputStream(java.io.File)
   - javaClass: java.io.FileOutputStream
     hooks:
       - method: $init
-        params: [[ java.io.File, file ]]
+        params:
+          - [java.io.File, file]

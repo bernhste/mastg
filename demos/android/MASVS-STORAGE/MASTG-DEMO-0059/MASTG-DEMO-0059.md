@@ -41,7 +41,7 @@ The unencrypted token and private-key values are visible in the XML file if the 
 2. Make sure you have @MASTG-TOOL-0145 installed on your machine and the frida-server running on the device
 3. Run `run.sh` to spawn the app with Frida
 4. Click the **Start** button
-5. Stop the script by pressing `Ctrl+C` and/or `q` to quit the Frida CLI
+5. Stop frooky by pressing `Ctrl+C` or `q`
 
 These are the relevant methods we are hooking to detect the use of `SharedPreferences` to write strings:
     - [`SharedPreferences.Editor.putString(...)`](https://developer.android.com/reference/android/content/SharedPreferences.Editor#putString(java.lang.String,%20java.lang.String))

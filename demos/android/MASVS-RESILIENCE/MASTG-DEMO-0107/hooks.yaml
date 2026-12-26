@@ -4,7 +4,9 @@ metadata:
   platform: Android
 
 hookCollections:
+  # Docs: https://developer.android.com/reference/javax/crypto/Cipher#doFinal(byte[])
   - javaClass: javax.crypto.Cipher
     hooks:
       - method: doFinal
-        params: [[ "byte[]", input ]]
+        params:
+          - ["byte[]", input]

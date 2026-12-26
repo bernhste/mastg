@@ -1,13 +1,10 @@
 metadata:
   id: MASTG-DEMO-0059
-  name: SharedPreferences Sensitive Data Storage
+  name: Using SharedPreferences to Write Sensitive Data Unencrypted to the App Sandbox
   platform: Android
 
-types:
-  # Each put method returns the editor. Show only its class instead of all values written so far.
-  android.content.SharedPreferences.Editor: { decoder: hashCode }
-
 hookCollections:
+  # Docs: https://developer.android.com/reference/android/content/SharedPreferences.Editor
   - javaClass: android.content.SharedPreferences.Editor
     includeSubclasses: true
     settings:
@@ -15,20 +12,32 @@ hookCollections:
       maxStackFrames: 1
     hooks:
       - method: putString
-        params: [[ java.lang.String, key ], [ java.lang.String, value ]]
+        params:
+          - [java.lang.String, key]
+          - [java.lang.String, value]
       - method: putStringSet
-        params: [[ java.lang.String, key ], [ java.util.Set, values ]]
+        params:
+          - [java.lang.String, key]
+          - [java.util.Set, values]
 
+  # Docs: https://developer.android.com/reference/javax/crypto/Cipher
   - javaClass: javax.crypto.Cipher
     hooks:
       - method: getInstance
-        params: [[ java.lang.String, transformation ]]
+        params:
+          - [java.lang.String, transformation]
       - method: init
-        params: [[ int, opmode, { decoder: { constant: { fields: "*_MODE" } } } ], [ java.security.Key, key ]]
+        params:
+          - [int, opmode, { decoder: { constant: { fields: "*_MODE" } } }]
+          - [java.security.Key, key]
       - method: doFinal
-        params: [[ "byte[]", input ]]
+        params:
+          - ["byte[]", input]
 
+  # Docs: https://developer.android.com/reference/android/util/Base64#encodeToString(byte[],%20int)
   - javaClass: android.util.Base64
     hooks:
       - method: encodeToString
-        params: [[ "byte[]", input ], [ int, flags, { decoder: bitmask } ]]
+        params:
+          - ["byte[]", input]
+          - [int, flags, { decoder: bitmask }]

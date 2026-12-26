@@ -2,6 +2,7 @@
   {
     "javaClass": "java.io.File",
     "method": "$init",
+    "hashCode": "5b19358",
     "argsIn": [
       {
         "type": "java.io.File",
@@ -19,6 +20,7 @@
   {
     "javaClass": "java.io.File",
     "method": "$init",
+    "hashCode": "590bcb1",
     "argsIn": [
       {
         "type": "java.io.File",
@@ -36,6 +38,7 @@
   {
     "javaClass": "java.io.FileOutputStream",
     "method": "$init",
+    "hashCode": "7bdf517",
     "argsIn": [
       {
         "type": "java.io.File",
