@@ -2,7 +2,7 @@
   {
     "javaClass": "android.view.View",
     "method": "setAccessibilityDataSensitive",
-    "hashCode": "75942c0",
+    "hashCode": "11b75c1",
     "argsIn": [
       {
         "type": "int",
@@ -17,7 +17,7 @@
   {
     "javaClass": "android.view.View",
     "method": "setFilterTouchesWhenObscured",
-    "hashCode": "aa0494a",
+    "hashCode": "fb53c43",
     "argsIn": [{ "type": "boolean", "name": "enabled", "value": true }],
     "stackTrace": {
       "javaStackTrace": ["org.owasp.mastestapp.MastgTest.mastgTest (MastgTest.kt:58)"]
@@ -26,7 +26,7 @@
   {
     "javaClass": "android.view.View",
     "method": "setAccessibilityDataSensitive",
-    "hashCode": "5cff0bb",
+    "hashCode": "75942c0",
     "argsIn": [
       {
         "type": "int",
@@ -41,7 +41,7 @@
   {
     "javaClass": "android.view.View",
     "method": "setAccessibilityDataSensitive",
-    "hashCode": "df634aa",
+    "hashCode": "c3e1823",
     "argsIn": [
       {
         "type": "int",
