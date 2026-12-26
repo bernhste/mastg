@@ -6,10 +6,6 @@ metadata:
 settings:
   callerFilter: { startsWith: org.owasp.mastestapp.MastgTest }
 
-types:
-  android.content.Intent:
-    decoder: { fields: [mAction, mCategories] }
-
 hookCollections:
   - javaClass: org.owasp.mastestapp.MastgTest
     hooks:

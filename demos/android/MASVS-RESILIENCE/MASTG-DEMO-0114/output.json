@@ -2,18 +2,20 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.BOARD" },
-      { "type": "java.lang.String", "value": "goldfish_arm64" }
+      { "type": "java.lang.String", "value": "goldfish_x86_64" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
-      "value": "QueryResult(name=Build.BOARD, rawValue=goldfish_arm64, displayValue=goldfish_arm64)"
+      "value": "QueryResult(name=Build.BOARD, rawValue=goldfish_x86_64, displayValue=goldfish_x86_64)"
     }
   },
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.BRAND" },
       { "type": "java.lang.String", "value": "google" }
@@ -26,45 +28,49 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.DEVICE" },
-      { "type": "java.lang.String", "value": "emu64a" }
+      { "type": "java.lang.String", "value": "emu64xa" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
-      "value": "QueryResult(name=Build.DEVICE, rawValue=emu64a, displayValue=emu64a)"
+      "value": "QueryResult(name=Build.DEVICE, rawValue=emu64xa, displayValue=emu64xa)"
     }
   },
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.FINGERPRINT" },
       {
         "type": "java.lang.String",
-        "value": "google/sdk_gphone64_arm64/emu64a:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys"
+        "value": "google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys"
       }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
-      "value": "QueryResult(name=Build.FINGERPRINT, rawValue=google/sdk_gphone64_arm64/emu64a:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys, displayValue=google/sdk_gphone64_arm64/emu64a:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys)"
+      "value": "QueryResult(name=Build.FINGERPRINT, rawValue=google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys, displayValue=google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys)"
     }
   },
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.MODEL" },
-      { "type": "java.lang.String", "value": "sdk_gphone64_arm64" }
+      { "type": "java.lang.String", "value": "sdk_gphone64_x86_64" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
-      "value": "QueryResult(name=Build.MODEL, rawValue=sdk_gphone64_arm64, displayValue=sdk_gphone64_arm64)"
+      "value": "QueryResult(name=Build.MODEL, rawValue=sdk_gphone64_x86_64, displayValue=sdk_gphone64_x86_64)"
     }
   },
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.MANUFACTURER" },
       { "type": "java.lang.String", "value": "Google" }
@@ -77,18 +83,20 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.PRODUCT" },
-      { "type": "java.lang.String", "value": "sdk_gphone64_arm64" }
+      { "type": "java.lang.String", "value": "sdk_gphone64_x86_64" }
     ],
     "returnValue": {
       "type": "org.owasp.mastestapp.MastgTest.QueryResult",
-      "value": "QueryResult(name=Build.PRODUCT, rawValue=sdk_gphone64_arm64, displayValue=sdk_gphone64_arm64)"
+      "value": "QueryResult(name=Build.PRODUCT, rawValue=sdk_gphone64_x86_64, displayValue=sdk_gphone64_x86_64)"
     }
   },
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.HARDWARE" },
       { "type": "java.lang.String", "value": "ranchu" }
@@ -101,6 +109,7 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.ID" },
       { "type": "java.lang.String", "value": "BE2A.250530.026.F3" }
@@ -118,6 +127,7 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.RADIO" },
       { "type": "java.lang.String", "value": "1.0.0.0" }
@@ -130,11 +140,12 @@
   {
     "javaClass": "android.os.Build",
     "method": "getSerial",
-    "exception": "java.lang.SecurityException: getSerial: The uid 10314 does not meet the requirements to access device identifiers."
+    "exception": "java.lang.SecurityException: getSerial: The uid 10419 does not meet the requirements to access device identifiers."
   },
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.SERIAL" },
       { "type": "java.lang.String", "value": "unknown" }
@@ -147,6 +158,7 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.TAGS" },
       { "type": "java.lang.String", "value": "dev-keys" }
@@ -159,6 +171,7 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTest",
     "method": "queryBuildValue",
+    "hashCode": "ca4e8db",
     "argsIn": [
       { "type": "java.lang.String", "value": "Build.USER" },
       { "type": "java.lang.String", "value": "android-build" }
@@ -171,6 +184,7 @@
   {
     "javaClass": "android.app.ApplicationPackageManager",
     "method": "hasSystemFeature",
+    "hashCode": "58c9eb6",
     "argsIn": [
       { "type": "java.lang.String", "name": "name", "value": "android.hardware.telephony" }
     ],
@@ -179,31 +193,37 @@
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getLine1Number",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "java.lang.String", "value": "+15551234567" }
   },
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getNetworkCountryIso",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "java.lang.String", "value": "us" }
   },
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getNetworkType",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "int", "value": "NETWORK_TYPE_NR" }
   },
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getNetworkOperator",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "java.lang.String", "value": "310260" }
   },
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getNetworkOperatorName",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "java.lang.String", "value": "T-Mobile" }
   },
   {
     "javaClass": "android.app.ApplicationPackageManager",
     "method": "hasSystemFeature",
+    "hashCode": "14a3abc",
     "argsIn": [
       { "type": "java.lang.String", "name": "name", "value": "android.hardware.telephony.calling" }
     ],
@@ -212,27 +232,32 @@
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getPhoneType",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "int", "value": "PHONE_TYPE_GSM" }
   },
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getSimCountryIso",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "java.lang.String", "value": "us" }
   },
   {
     "javaClass": "android.telephony.TelephonyManager",
     "method": "getVoiceMailNumber",
+    "hashCode": "6dc068d",
     "returnValue": { "type": "java.lang.String", "value": "+15557654321" }
   },
   {
     "javaClass": "android.app.ApplicationPackageManager",
     "method": "queryIntentActivities",
+    "hashCode": "58c9eb6",
     "argsIn": [
       {
         "type": "android.content.Intent",
         "value": {
-          "mAction": "android.intent.action.MAIN",
-          "mCategories": [
+          "action": "android.intent.action.MAIN",
+          "flags": [],
+          "categories": [
             { "type": "java.lang.String", "value": "android.intent.category.LAUNCHER" }
           ]
         }
@@ -244,6 +269,7 @@
   {
     "javaClass": "android.app.ApplicationPackageManager",
     "method": "getPackageInfo",
+    "hashCode": "58c9eb6",
     "argsIn": [
       { "type": "java.lang.String", "value": "com.google.android.launcher.layouts.genymotion" },
       { "type": "android.content.pm.PackageManager.PackageInfoFlags", "value": { "mValue": 0 } }
@@ -253,6 +279,7 @@
   {
     "javaClass": "android.app.ApplicationPackageManager",
     "method": "getPackageInfo",
+    "hashCode": "58c9eb6",
     "argsIn": [
       { "type": "java.lang.String", "value": "com.bignox.app" },
       { "type": "android.content.pm.PackageManager.PackageInfoFlags", "value": { "mValue": 0 } }
@@ -262,6 +289,7 @@
   {
     "javaClass": "android.app.ActivityManager",
     "method": "getRunningServices",
+    "hashCode": "ad82166",
     "argsIn": [{ "type": "int", "value": 20 }],
     "returnValue": { "type": "java.util.List", "value": { "size": 0 } }
   },
@@ -271,14 +299,14 @@
     "argsIn": [{ "type": "int", "name": "name", "value": "GL_RENDERER" }],
     "returnValue": {
       "type": "java.lang.String",
-      "value": "Android Emulator OpenGL ES Translator (ANGLE (Apple, Vulkan 1.4.363 (Apple M1 Pro (0x00000064)), KosmicKrisp-26.2.99))"
+      "value": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5080/PCIe/SSE2)"
     }
   },
   {
     "javaClass": "android.opengl.GLES20",
     "method": "glGetString",
     "argsIn": [{ "type": "int", "name": "name", "value": "GL_VENDOR" }],
-    "returnValue": { "type": "java.lang.String", "value": "Google (Google Inc. (Apple))" }
+    "returnValue": { "type": "java.lang.String", "value": "Google (NVIDIA Corporation)" }
   },
   {
     "javaClass": "android.opengl.GLES20",
@@ -286,7 +314,7 @@
     "argsIn": [{ "type": "int", "name": "name", "value": "GL_VERSION" }],
     "returnValue": {
       "type": "java.lang.String",
-      "value": "OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc))"
+      "value": "OpenGL ES 3.1 (4.5.0 NVIDIA 620.85.02)"
     }
   }
 ]

@@ -4,16 +4,8 @@ metadata:
   platform: Android
 
 types:
-  android.webkit.WebView:
-    decoder: { call: [getSettings] }
-  android.webkit.WebSettings:
-    decoder:
-      call:
-        - getJavaScriptEnabled
-        - getAllowFileAccess
-        - getAllowFileAccessFromFileURLs
-        - getAllowUniversalAccessFromFileURLs
-        - getAllowContentAccess
+  # Show the effective settings of the WebView instead of only its class
+  android.webkit.WebView: { decoder: { call: [getSettings] } }
 
 hookCollections:
   # Record explicit WebSettings setter calls

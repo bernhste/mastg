@@ -43,7 +43,7 @@ The test passes because the output confirms the app implements emulator detectio
 
 - **`Build.*` field accesses for build property checks:**
     - The app reads 13 build properties (`Build.BOARD`, `Build.BRAND`, `Build.DEVICE`, `Build.FINGERPRINT`, `Build.MODEL`, `Build.MANUFACTURER`, `Build.PRODUCT`, `Build.HARDWARE`, `Build.ID`, `Build.RADIO`, `Build.SERIAL`, `Build.TAGS`, `Build.USER`) and compares them against known emulator values.
-    - Several values are characteristic of an emulated device (e.g., `Build.BOARD=goldfish_arm64`, `Build.DEVICE=emu64a`, `Build.HARDWARE=ranchu`, `Build.TAGS=dev-keys`).
+    - Several values are characteristic of an emulated device (e.g., `Build.BOARD=goldfish_x86_64`, `Build.DEVICE=emu64xa`, `Build.HARDWARE=ranchu`, `Build.TAGS=dev-keys`).
 
 - **`PackageManager.hasSystemFeature` calls for feature checks:**
     - The app checks for `android.hardware.telephony` and `android.hardware.telephony.calling` to determine telephony capabilities.

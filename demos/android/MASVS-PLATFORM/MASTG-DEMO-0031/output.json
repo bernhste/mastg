@@ -2,6 +2,7 @@
   {
     "javaClass": "com.android.webview.chromium.ContentSettingsAdapter",
     "method": "setJavaScriptEnabled",
+    "hashCode": "dde88f",
     "argsIn": [{ "type": "boolean", "value": true }],
     "stackTrace": {
       "javaStackTrace": [
@@ -12,6 +13,7 @@
   {
     "javaClass": "com.android.webview.chromium.ContentSettingsAdapter",
     "method": "setAllowFileAccess",
+    "hashCode": "dde88f",
     "argsIn": [{ "type": "boolean", "value": true }],
     "stackTrace": {
       "javaStackTrace": [
@@ -22,6 +24,7 @@
   {
     "javaClass": "com.android.webview.chromium.ContentSettingsAdapter",
     "method": "setAllowFileAccessFromFileURLs",
+    "hashCode": "dde88f",
     "argsIn": [{ "type": "boolean", "value": true }],
     "stackTrace": {
       "javaStackTrace": [
@@ -32,6 +35,7 @@
   {
     "javaClass": "android.webkit.WebViewClient",
     "method": "onPageFinished",
+    "hashCode": "ba8ede0",
     "argsIn": [
       {
         "type": "android.webkit.WebView",
@@ -40,11 +44,13 @@
           "getSettings": {
             "type": "com.android.webview.chromium.ContentSettingsAdapter",
             "value": {
-              "getJavaScriptEnabled": true,
-              "getAllowFileAccess": true,
-              "getAllowFileAccessFromFileURLs": true,
-              "getAllowUniversalAccessFromFileURLs": false,
-              "getAllowContentAccess": true
+              "javaScriptEnabled": true,
+              "allowContentAccess": true,
+              "allowFileAccess": true,
+              "allowFileAccessFromFileURLs": true,
+              "allowUniversalAccessFromFileURLs": false,
+              "mixedContentMode": "MIXED_CONTENT_NEVER_ALLOW",
+              "safeBrowsingEnabled": true
             }
           }
         }

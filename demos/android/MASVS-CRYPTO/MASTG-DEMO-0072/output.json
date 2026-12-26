@@ -2,6 +2,7 @@
   {
     "javaClass": "android.security.keystore.KeyGenParameterSpec.Builder",
     "method": "$init",
+    "hashCode": "c786565",
     "argsIn": [
       { "type": "java.lang.String", "name": "keystoreAlias", "value": "MultiPurposeKey" },
       {
@@ -17,11 +18,16 @@
     "argsIn": [
       { "type": "java.lang.String", "name": "transformation", "value": "RSA/ECB/PKCS1Padding" }
     ],
-    "returnValue": { "type": "javax.crypto.Cipher", "value": "javax.crypto.Cipher" }
+    "returnValue": {
+      "type": "javax.crypto.Cipher",
+      "value": "javax.crypto.Cipher",
+      "hashCode": "ad01cf4"
+    }
   },
   {
     "javaClass": "javax.crypto.Cipher",
     "method": "init",
+    "hashCode": "ad01cf4",
     "argsIn": [
       { "type": "int", "name": "opmode", "value": "ENCRYPT_MODE" },
       {
@@ -32,7 +38,7 @@
           "value": {
             "algorithm": "RSA",
             "format": "X.509",
-            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100b944307d70011bd518ab238b77e8da2c87a17d9ab0bca8afdee6defb3e26c2655e15ecbbe1a9d875d19086cb00c962606ef3c374db35b4053f348c508f0bf491731a0af59428222d8b7f3b92e5dbb92b4d2eeac6be97048234ad9a39dd71362aa527b78184f0bffb654f3d289f2788dfdd5ff357adf24eadfeddbd4df5feb638669e438b892bb6c5cc1bcf8cc7468a4e2c0f1fa116167ff5759d671eae9f32e6ebde00ce8f4bc25c72c68dba5890c379014b21dda146b51ec6ea3b66b2ccdfb79a60042a6ddda9070d49c368380168490b46c490590bb4adaafda15ba439b0461aef59c996d5d933d80b88cbf50ab1242403bdc40b30b90e9b1e836994505b790203010001"
+            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100a81d61eaa1a58b2ff8602e06c4f7d7a92ba5e08c1a93ba6a49ba301346c9eea077ea1f499e70727308650e3835643e31dd3925cd6e1d8c42ec4a741f87ba1915b0636742b9c8d505b8bdfd05c8bd81b448a37f2f604a994a5117a00facbb8ebafe4f2e77998ead739ef92f5cc4eebd2d8087b57ae4c6a6615941087b731dc2ed117028cb1055cf673d2d08906bacc2dba3e6bc87157b6b1986292facae13ebb9cbf5c38f8057c71b14a97d1a5b2f5cd1cb1e1f2398003f77ce4839a46c621e867be085541f1016f4418c543e7898d83bea8c3bd1ace0d88da7098f9cc691c413db932b8d81fec6742e8c6e300fb0577d73f13fb972cbf17192e954dcddaab1ad0203010001"
           }
         }
       }
@@ -44,11 +50,16 @@
     "argsIn": [
       { "type": "java.lang.String", "name": "transformation", "value": "RSA/ECB/PKCS1Padding" }
     ],
-    "returnValue": { "type": "javax.crypto.Cipher", "value": "javax.crypto.Cipher" }
+    "returnValue": {
+      "type": "javax.crypto.Cipher",
+      "value": "javax.crypto.Cipher",
+      "hashCode": "f0abe92"
+    }
   },
   {
     "javaClass": "javax.crypto.Cipher",
     "method": "init",
+    "hashCode": "f0abe92",
     "argsIn": [
       { "type": "int", "name": "opmode", "value": "DECRYPT_MODE" },
       {
@@ -56,7 +67,7 @@
         "name": "key",
         "value": {
           "type": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey",
-          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@3d434578"
+          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@fb93f1e5"
         }
       }
     ]
@@ -70,20 +81,21 @@
       "value": {
         "type": "java.security.Signature.Delegate",
         "value": "java.security.Signature.Delegate",
-        "hashCode": "e55e1d8"
+        "hashCode": "e1231de"
       }
     }
   },
   {
     "javaClass": "java.security.Signature",
     "method": "initSign",
+    "hashCode": "e1231de",
     "argsIn": [
       {
         "type": "java.security.PrivateKey",
         "name": "privateKey",
         "value": {
           "type": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey",
-          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@3d434578"
+          "value": "android.security.keystore2.AndroidKeyStoreRSAPrivateKey@fb93f1e5"
         }
       }
     ]
@@ -97,13 +109,14 @@
       "value": {
         "type": "java.security.Signature.Delegate",
         "value": "java.security.Signature.Delegate",
-        "hashCode": "9a1a816"
+        "hashCode": "5ce168c"
       }
     }
   },
   {
     "javaClass": "java.security.Signature",
     "method": "initVerify",
+    "hashCode": "5ce168c",
     "argsIn": [
       {
         "type": "java.security.PublicKey",
@@ -113,7 +126,7 @@
           "value": {
             "algorithm": "RSA",
             "format": "X.509",
-            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100b944307d70011bd518ab238b77e8da2c87a17d9ab0bca8afdee6defb3e26c2655e15ecbbe1a9d875d19086cb00c962606ef3c374db35b4053f348c508f0bf491731a0af59428222d8b7f3b92e5dbb92b4d2eeac6be97048234ad9a39dd71362aa527b78184f0bffb654f3d289f2788dfdd5ff357adf24eadfeddbd4df5feb638669e438b892bb6c5cc1bcf8cc7468a4e2c0f1fa116167ff5759d671eae9f32e6ebde00ce8f4bc25c72c68dba5890c379014b21dda146b51ec6ea3b66b2ccdfb79a60042a6ddda9070d49c368380168490b46c490590bb4adaafda15ba439b0461aef59c996d5d933d80b88cbf50ab1242403bdc40b30b90e9b1e836994505b790203010001"
+            "encoded": "0x30820122300d06092a864886f70d01010105000382010f003082010a0282010100a81d61eaa1a58b2ff8602e06c4f7d7a92ba5e08c1a93ba6a49ba301346c9eea077ea1f499e70727308650e3835643e31dd3925cd6e1d8c42ec4a741f87ba1915b0636742b9c8d505b8bdfd05c8bd81b448a37f2f604a994a5117a00facbb8ebafe4f2e77998ead739ef92f5cc4eebd2d8087b57ae4c6a6615941087b731dc2ed117028cb1055cf673d2d08906bacc2dba3e6bc87157b6b1986292facae13ebb9cbf5c38f8057c71b14a97d1a5b2f5cd1cb1e1f2398003f77ce4839a46c621e867be085541f1016f4418c543e7898d83bea8c3bd1ace0d88da7098f9cc691c413db932b8d81fec6742e8c6e300fb0577d73f13fb972cbf17192e954dcddaab1ad0203010001"
           }
         }
       }

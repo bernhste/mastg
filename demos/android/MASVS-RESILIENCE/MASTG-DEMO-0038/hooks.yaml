@@ -6,10 +6,6 @@ metadata:
 settings:
   callerFilter: { startsWith: org.owasp.mastestapp. }
 
-types:
-  android.os.StrictMode.VmPolicy.Builder: { decoder: { fields: [mMask] } }
-  android.os.StrictMode.ThreadPolicy.Builder: { decoder: { fields: [mMask] } }
-
 hookCollections:
   # Docs: https://developer.android.com/reference/android/os/StrictMode
   - javaClass: android.os.StrictMode

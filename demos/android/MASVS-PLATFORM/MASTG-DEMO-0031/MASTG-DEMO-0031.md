@@ -55,7 +55,7 @@ A simple Python server that listens for incoming requests on port 5001 and logs 
 
 {{ hooks.yaml # run.sh }}
 
-`hooks.yaml` hooks the `WebSettings` setter methods (with `includeSubclasses: true` and Java stack traces) as well as `WebViewClient.onPageFinished`, where `types` with `call` decoders on `WebView` and `WebSettings` inspect the effective `WebSettings` values.
+`hooks.yaml` hooks the `WebSettings` setter methods (with `includeSubclasses: true` and Java stack traces) as well as `WebViewClient.onPageFinished`, where `types` with a `call` decoder on `WebView` shows the effective `WebSettings` values.
 
 ## Observation
 
@@ -73,4 +73,4 @@ The test **fails** due to the following WebView settings being configured:
 
 {{ evaluation.txt }}
 
-As indicated by the setter events and stack traces in `output.json`, `setJavaScriptEnabled(true)` (`MastgTestWebView.kt:30`), `setAllowFileAccess(true)` (`MastgTestWebView.kt:37`), and `setAllowFileAccessFromFileURLs(true)` (`MastgTestWebView.kt:42`) were explicitly called in the `mastgTest` method of the `MastgTestWebView` class, while `getAllowUniversalAccessFromFileURLs` remained `false`. Since this app is a demo and symbols aren't stripped, we can see the exact file and line numbers where the settings were configured.
+As indicated by the setter events and stack traces in `output.json`, `setJavaScriptEnabled(true)` (`MastgTestWebView.kt:30`), `setAllowFileAccess(true)` (`MastgTestWebView.kt:37`), and `setAllowFileAccessFromFileURLs(true)` (`MastgTestWebView.kt:42`) were explicitly called in the `mastgTest` method of the `MastgTestWebView` class, while `allowUniversalAccessFromFileURLs` remained `false`. Since this app is a demo and symbols aren't stripped, we can see the exact file and line numbers where the settings were configured.

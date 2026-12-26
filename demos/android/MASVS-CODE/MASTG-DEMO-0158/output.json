@@ -2,12 +2,13 @@
   {
     "javaClass": "android.webkit.WebView",
     "method": "setWebViewClient",
+    "hashCode": "9d6abee",
     "argsIn": [
       {
         "type": "android.webkit.WebViewClient",
         "value": {
           "type": "org.owasp.mastestapp.MastgTestWebView$mastgTest$2",
-          "value": "org.owasp.mastestapp.MastgTestWebView$mastgTest$2@e8a9c26"
+          "value": "org.owasp.mastestapp.MastgTestWebView$mastgTest$2@faf569"
         }
       }
     ]
@@ -15,8 +16,14 @@
   {
     "javaClass": "org.owasp.mastestapp.MastgTestWebView$mastgTest$2",
     "method": "shouldInterceptRequest",
+    "hashCode": "faf569",
     "argsIn": [
-      { "type": "android.webkit.WebView", "name": "view", "value": "android.webkit.WebView" },
+      {
+        "type": "android.webkit.WebView",
+        "name": "view",
+        "value": "android.webkit.WebView",
+        "hashCode": "9d6abee"
+      },
       {
         "type": "android.webkit.WebResourceRequest",
         "name": "request",

@@ -56,7 +56,7 @@ A simple Python server that listens for incoming requests on port 5001 and logs 
 
 {{ hooks.yaml # run.sh }}
 
-`hooks.yaml` hooks the `WebSettings` setter methods (with `includeSubclasses: true` and Java stack traces) as well as `WebViewClient.onPageFinished`, where `types` with `call` decoders on `WebView` and `WebSettings` inspect the effective `WebSettings` values.
+`hooks.yaml` hooks the `WebSettings` setter methods (with `includeSubclasses: true` and Java stack traces) as well as `WebViewClient.onPageFinished`, where `types` with a `call` decoder on `WebView` shows the effective `WebSettings` values.
 
 ## Observation
 
@@ -74,6 +74,6 @@ The test **fails** due to the following WebView settings being configured:
 
 {{ evaluation.txt }}
 
-Note that the method `setAllowContentAccess` is not explicitly called in the code: `output.json` shows explicit setter calls only for `setJavaScriptEnabled(true)` (`MastgTestWebView.kt:29`) and `setAllowUniversalAccessFromFileURLs(true)` (`MastgTestWebView.kt:43`), while `onPageFinished` confirms `getAllowContentAccess` is `true` by default.
+Note that the method `setAllowContentAccess` is not explicitly called in the code: `output.json` shows explicit setter calls only for `setJavaScriptEnabled(true)` (`MastgTestWebView.kt:29`) and `setAllowUniversalAccessFromFileURLs(true)` (`MastgTestWebView.kt:43`), while `onPageFinished` confirms `allowContentAccess` is `true` by default.
 
 As indicated by the stack traces in the output, the settings were called in the `mastgTest` method of the `MastgTestWebView` class. Since this app is a demo and code obfuscation tools like ProGuard or R8 are not applied, we can even see the exact file name and line numbers where the settings were configured (`MastgTestWebView.kt:29` and `MastgTestWebView.kt:43`). In a production build, this information is typically removed or obfuscated unless explicitly preserved.

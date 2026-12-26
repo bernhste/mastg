@@ -4,7 +4,6 @@ metadata:
   platform: Android
 
 types:
-  android.webkit.WebView: { decoder: hashCode }
   # Call getters to expose the URL, HTTP method, and whether the request targets the main frame
   android.webkit.WebResourceRequest:
     decoder:

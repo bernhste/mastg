@@ -9,6 +9,7 @@ settings:
 types:
   # AndroidKeyStoreRSAPrivateKey overrides toString() using the underlying KeyStore key ID
   java.security.PrivateKey: { decoder: string }
+  # Links the instance that getInstance returns to its init, initSign and initVerify events
   javax.crypto.Cipher: { decoder: hashCode }
   java.security.Signature: { decoder: hashCode }
 

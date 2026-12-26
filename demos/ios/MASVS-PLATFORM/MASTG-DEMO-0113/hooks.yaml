@@ -3,21 +3,6 @@ metadata:
   name: Runtime Monitoring of Text Input Fields Not Hiding Sensitive Data
   platform: iOS
 
-types:
-  UITextField:
-    decoder:
-      call:
-        - text
-        - placeholder
-        - accessibilityIdentifier
-        - isSecureTextEntry
-  UITextView:
-    decoder:
-      call:
-        - text
-        - accessibilityIdentifier
-        - isSecureTextEntry
-
 hookCollections:
   # UIKit posts DidEndEditing with the UITextField / UITextView instance as `object` when a field loses focus
   # Docs: https://developer.apple.com/documentation/foundation/nsnotificationcenter/postnotificationname:object:userinfo:?language=objc

@@ -2,14 +2,21 @@
   {
     "javaClass": "android.os.StrictMode.VmPolicy.Builder",
     "method": "detectLeakedClosableObjects",
-    "returnValue": { "type": "android.os.StrictMode.VmPolicy.Builder", "value": { "mMask": 2 } }
+    "hashCode": "e642806",
+    "returnValue": {
+      "type": "android.os.StrictMode.VmPolicy.Builder",
+      "value": "android.os.StrictMode.VmPolicy.Builder",
+      "hashCode": "e642806"
+    }
   },
   {
     "javaClass": "android.os.StrictMode.VmPolicy.Builder",
     "method": "penaltyLog",
+    "hashCode": "e642806",
     "returnValue": {
       "type": "android.os.StrictMode.VmPolicy.Builder",
-      "value": { "mMask": 1073741826 }
+      "value": "android.os.StrictMode.VmPolicy.Builder",
+      "hashCode": "e642806"
     }
   },
   {
