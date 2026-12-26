@@ -30,4 +30,4 @@ hookCollections:
       - method: getPackageInfo
         params:
           - [java.lang.String, packageName]
-          - [int, flags, { decoder: { bitmask: { fields: "GET_*" } } }]
+          - [int, flags, { decoder: { bitmask: { names: "GET_*" } } }]

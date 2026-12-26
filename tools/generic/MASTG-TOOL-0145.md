@@ -26,12 +26,12 @@ frooky is a Frida-based dynamic analysis tool for Android and iOS applications. 
 frooky requires Python 3.12 or later.
 
 !!! warning
-    The YAML hook files used in the MASTG require frooky 0.13.0b6 or later, which isn't available on PyPI yet. `pip install frooky` installs an older version that doesn't support them.
+    The YAML hook files used in the MASTG require frooky 0.13.0b8 or later, which isn't available on PyPI yet. `pip install frooky` installs an older version that doesn't support them.
 
 Until then, build and install it from source. This requires [uv](https://docs.astral.sh/uv/) and [Node.js](https://nodejs.org/):
 
 ```bash
-git clone --branch v0.13.0b6 https://github.com/frooky-org/frooky.git
+git clone --branch v0.13.0b8 https://github.com/frooky-org/frooky.git
 cd frooky
 uv sync
 uv run scripts/compile_agent.py
@@ -64,4 +64,4 @@ By default, frooky writes the captured events and information about the session 
 frooky -U -f com.example.app --minimal --format json hooks.yaml
 ```
 
-Refer to the [official documentation](https://github.com/frooky-org/frooky/blob/v0.13.0b6/docs/README.md) for more details on command-line options and hook files.
+Refer to the [official documentation](https://github.com/frooky-org/frooky/blob/v0.13.0b8/docs/README.md) for more details on command-line options and hook files.
